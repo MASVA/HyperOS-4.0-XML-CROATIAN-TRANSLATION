@@ -842,6 +842,7 @@ Poboljšana sigurnost."</string>
   <string name="navigation_position_right">Desno</string>
   <string name="navigation_position_summary">Prilagođeni položaji navigacijskih tipki mogu se primijeniti samo na Početni zaslon</string>
   <string name="navigation_position_title">Položaj navigacijskih tipki</string>
+  <string name="navigation_shortcut_side_slide_hold_title">Povucite i držite prečac</string>
   <string name="navigation_set_miui_home_as_default_dialog_cancel">Odustani</string>
   <string name="navigation_set_miui_home_as_default_dialog_message">"Ne možete koristiti geste na cijelom zaslonu s pokretačima trećih strana. Prebaciti se na pokretač sustava i uključiti geste na cijelom zaslonu?"</string>
   <string name="navigation_set_miui_home_as_default_dialog_ok">U redu</string>

@@ -44,14 +44,14 @@
   <string name="PERSOSUBSTATE_RUIM_RUIM_PUK_IN_PROGRESS">Zahtjev za PUK otključavanje…</string>
   <string name="PERSOSUBSTATE_RUIM_RUIM_PUK_SUCCESS">PUK otključavanje bilo je uspješno.</string>
   <string name="PERSOSUBSTATE_RUIM_RUIM_SUCCESS">RUIM otključavanje bilo je uspješno.</string>
-  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_ENTRY">Otključavanje PIN-a RUIM mob. operatera</string>
-  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_ERROR">Zahtjev za otključavanja RUIM mob. operatera nije uspjelo.</string>
-  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_IN_PROGRESS">Zahtjev za otključavanje RUIM mob. operatera…</string>
+  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_ENTRY">Otključavanje PIN-a RUIM mob. davatelja usluga</string>
+  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_ERROR">Zahtjev za otključavanja RUIM mob. davatelja usluga nije uspjelo.</string>
+  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_IN_PROGRESS">Zahtjev za otključavanje RUIM mob. davatelja usluga…</string>
   <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_PUK_ENTRY">Unesi PUK</string>
   <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_PUK_ERROR">PUK otključavanje nije uspjelo.</string>
   <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_PUK_IN_PROGRESS">Zahtjev za PUK otključavanje…</string>
   <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_PUK_SUCCESS">PUK otključavanje bilo je uspješno.</string>
-  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_SUCCESS">Otključavanje RUIM mob. operatera bilo je uspješno.</string>
+  <string name="PERSOSUBSTATE_RUIM_SERVICE_PROVIDER_SUCCESS">Otključavanje RUIM mob. davatelja usluga bilo je uspješno.</string>
   <string name="PERSOSUBSTATE_SIM_CORPORATE_ENTRY">SIM PIN korporativno otključavanje</string>
   <string name="PERSOSUBSTATE_SIM_CORPORATE_ERROR">Zahtjev za otključavanja SIM PIN-a korporativno otključavanje nije uspjelo.</string>
   <string name="PERSOSUBSTATE_SIM_CORPORATE_IN_PROGRESS">Zahtjev za SIM korporativno otključavanje…</string>
@@ -88,14 +88,14 @@
   <string name="PERSOSUBSTATE_SIM_NS_SP_ERROR">NS_SP zahtjev za otključavanje nije uspio.</string>
   <string name="PERSOSUBSTATE_SIM_NS_SP_IN_PROGRESS">Traži se otključavanje NS_SP-a…</string>
   <string name="PERSOSUBSTATE_SIM_NS_SP_SUCCESS">NS_SP otključavanje uspješno.</string>
-  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_ENTRY">Otključavanje SIM-a PIN  mob. operatera</string>
-  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_ERROR">Otključavanje SIM-a mob. operatera nije uspjelo.</string>
-  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_IN_PROGRESS">Zahtjev za otključavanje SIM-a mob. operatera…</string>
+  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_ENTRY">Otključavanje SIM-a PIN  mob. davatelja usluga</string>
+  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_ERROR">Otključavanje SIM-a mob. davatelja usluga nije uspjelo.</string>
+  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_IN_PROGRESS">Zahtjev za otključavanje SIM-a mob. davatelja usluga…</string>
   <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_PUK_ENTRY">Unesi PUK</string>
   <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_PUK_ERROR">PUK otključavanje nije uspjelo.</string>
   <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_PUK_IN_PROGRESS">Zahtjev za PUK otključavanje…</string>
   <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_PUK_SUCCESS">PUK otključavanje bilo je uspješno.</string>
-  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_SUCCESS">Otključavanje SIM-a mob. operatera bilo je uspješno.</string>
+  <string name="PERSOSUBSTATE_SIM_SERVICE_PROVIDER_SUCCESS">Otključavanje SIM-a mob. davatelja usluga bilo je uspješno.</string>
   <string name="PERSOSUBSTATE_SIM_SIM_ENTRY">Otključavanje SIM PIN-a</string>
   <string name="PERSOSUBSTATE_SIM_SIM_ERROR">Zahtjev za otključavanje SIM -a nije uspjelo.</string>
   <string name="PERSOSUBSTATE_SIM_SIM_IN_PROGRESS">Zahtjev za SIM otključavanje…</string>
@@ -537,7 +537,7 @@ Audio"</string>
   <string name="bugreport_in_power">Prečac izvješća o pogreškama</string>
   <string name="bugreport_in_power_summary">Prikaži tipku u izborniku napajanja za izradu izvješća o programskim pogreškama</string>
   <string name="business_hall_settings_summary">Kontrolirajte svoje pozive i korištenje podataka</string>
-  <string name="business_hall_settings_title">Postavke plana operatera</string>
+  <string name="business_hall_settings_title">Postavke plana davatelja usluga</string>
   <string name="button_convert_fbe">Izbriši i pretvori…</string>
   <string name="c_iwlan_exit_notification_description">Isključivanje može pomoći u dobivanju usluge.</string>
   <string name="c_iwlan_exit_notification_negative_button">ODBACI</string>
@@ -783,11 +783,11 @@ Audio"</string>
   <string name="carrier_info">Informacije davatelja usluge</string>
   <string name="carrier_mmi_msg_title">%s poruka</string>
   <string name="carrier_name">(Naziv davatelja usluge)</string>
-  <string name="carrier_network_change_mode">Promjena mreže operatera</string>
-  <string name="carrier_provisioning">Informacije o uslugama mobilnog operatera</string>
+  <string name="carrier_network_change_mode">Promjena mreže davatelja usluga</string>
+  <string name="carrier_provisioning">Informacije o uslugama mobilnog davatelja usluga</string>
   <string name="carrier_settings_euicc">Davatelj usluge</string>
   <string name="carrier_settings_euicc_summary">%1$s — %2$s</string>
-  <string name="carrier_settings_title">Postavke mobil. operatera</string>
+  <string name="carrier_settings_title">Postavke mobil. davatelja usluga</string>
   <string name="category_personal">Osobno</string>
   <string name="category_work">Posao</string>
   <string name="cb_psw_dont_match">Zaporke se ne podudaraju</string>
@@ -871,8 +871,8 @@ Audio"</string>
   <string name="character_counter_content_description">Uneseno znakova: %1$d od %2$d</string>
   <string name="character_counter_overflowed_content_description">Prekoračeno je ograničenje broja znakova %1$d od %2$d</string>
   <string name="charge_length_format">Prije %1$s</string>
-  <string name="checkbox_do_not_show_again">"Ne prikazuj više"</string>
-  <string name="china_mobile_palm_category">Usluge operatera</string>
+  <string name="checkbox_do_not_show_again">"Ne prikazuj ponovno"</string>
+  <string name="china_mobile_palm_category">Usluge davatelja usluga</string>
   <string name="china_mobile_palm_title">CMCC Online sala za usluge</string>
   <string name="chip_text">Chip tekst</string>
   <string name="choose_network_title">Odaberite mrežu</string>
@@ -1036,8 +1036,8 @@ Isključiti mobilne podatke?"</string>
   <string name="data_during_calls_title">Podaci tijekom poziva</string>
   <string name="data_enable_always_warn">Koristiti mobilne podatke?</string>
   <string name="data_enable_summary">Dopusti upotrebu podataka</string>
-  <string name="data_enable_warning">Dopuštanje da se uvijek koristi mobilni podaci može stvoriti dodatne troškove izvan vašeg mobilnog plana. Povezati se svejedno?</string>
-  <string name="data_enable_warning_lgu">"Ako u vašem planu mobilnog operatera nije drugačije navedeno, korištenje mobilnih podataka može vam generirati dodatne troškove operatera.
+  <string name="data_enable_warning">Dopuštanje da se uvijek koriste mobilni podaci može generirati dodatne troškove izvan vašeg mobilnog plana. Povezati se svejedno?</string>
+  <string name="data_enable_warning_lgu">"Ako u vašem planu mobilnog davatelja usluga nije drugačije navedeno, korištenje mobilnih podataka može vam generirati dodatne troškove davatelja usluga.
 
 Koristiti svejedno mobilne podatke?"</string>
   <string name="data_enabled">Podaci su omogućeni</string>
@@ -1059,7 +1059,7 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="dc_alert_dialog_message">Neke aplikacije zahtijevaju mobilnu podatkovnu vezu. Možete se obratiti mobilnom operateru da biste saznali što vam je dostupno %s.</string>
   <string name="dc_alert_dialog_title">Upozorenje uporabe podataka</string>
   <string name="dds_switch_warning_message_data_off">"Ne mogu pronaći SIM %1$s. SIM %2$s je postavljena kao vaša zadana mobilna podatkovna kartica. Mobilni podaci sada su isključeni."</string>
-  <string name="dds_switch_warning_message_data_on">"Ne mogu pronaći SIM %1$s. SIM %2$s je postavljena kao vaša zadana mobilna podatkovna kartica. Mobilni podaci isključeni su kako bi se izbjegle nepotrebne naknade operatera."</string>
+  <string name="dds_switch_warning_message_data_on">"Ne mogu pronaći SIM %1$s. SIM %2$s je postavljena kao vaša zadana mobilna podatkovna kartica. Mobilni podaci isključeni su kako bi se izbjegle nepotrebne naknade davatelja usluga."</string>
   <string name="deactivate_all">Otkaži sve</string>
   <string name="debug_app">Aplikacija za otklanjanje pogrešaka</string>
   <string name="debug_app_not_set">Nema aplikacije za otklanjanje pogrešaka</string>
@@ -1076,7 +1076,7 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="debug_monitoring_category">Nadzor</string>
   <string name="debug_networking_category">Umrežavanje</string>
   <string name="debug_view_attributes">Uključi pregled atributa prikaza</string>
-  <string name="default_carrier_mmi_msg_title">Poruka operatera</string>
+  <string name="default_carrier_mmi_msg_title">Poruka davatelja usluga</string>
   <string name="default_data_title">Podaci</string>
   <string name="default_notification_description">Zadani zvuk (%1$s)</string>
   <string name="default_preference_summary">Nije postavljeno</string>
@@ -1253,7 +1253,7 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="dual_4g_switch_title">Dvostruki 4G</string>
   <string name="dual_mic_summary">Potiskuje buku u pozadini za vrijeme poziva</string>
   <string name="dual_mic_title">Smanjenje buke</string>
-  <string name="dual_sim_smart_call_forward_dialog_message">Da bi ova značajka ispravno radila, prosljeđivanje poziva mora biti uključeno na obje SIM kartice. Pojedinosti o opcijama preusmjeravanja poziva i cijenama potražite kod svog operatera.</string>
+  <string name="dual_sim_smart_call_forward_dialog_message">Da bi ova značajka ispravno radila, prosljeđivanje poziva mora biti uključeno na obje SIM kartice. Pojedinosti o opcijama preusmjeravanja poziva i cijenama potražite kod svog davatelja usluga.</string>
   <string name="dual_sim_smart_call_forward_failed">"Nije moguće postaviti"</string>
   <string name="dual_sim_smart_call_forward_failed_cause">Došlo je do mrežne pogreške. Pričekajte minutu ili dvije i pokušajte ponovno.</string>
   <string name="dual_sim_smart_call_forward_summary">"Proslijedi pozive na drugu SIM karticu kada se ne mogu prihvatiti"</string>
@@ -1385,7 +1385,7 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="enter_callbarring_password">Unesite zaporku zabrane poziva (%d brojeva)</string>
   <string name="enter_esim_manager">Upravljanje eSIM-om</string>
   <string name="enter_esim_manager_title">Upravljanje eSIM-om</string>
-  <string name="enter_esim_service_support_summary">Pogledajte popis podržanih operatera</string>
+  <string name="enter_esim_service_support_summary">Pogledajte popis podržanih davatelja usluga</string>
   <string name="enter_esim_service_support_title">Podržani operateri</string>
   <string name="enter_input">USSD poruka mora imati između %1$d i %2$d znakova. Molimo pokušajte ponovo.</string>
   <string name="enter_mep_esim_manager_title">Upravljaj SIM-om</string>
@@ -1483,7 +1483,7 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="fire_type_description">Vatrogasci</string>
   <string name="fiveg_available_status1">NR dostupan :</string>
   <string name="fiveg_bearer_status1">5G status davatelja usluga :</string>
-  <string name="fiveg_carrier_aggregation_title">Agregacija 5G operatera</string>
+  <string name="fiveg_carrier_aggregation_title">Agregacija 5G davatelja usluga</string>
   <string name="fiveg_endc_available1">NR ENDC dostupan :</string>
   <string name="fiveg_endc_status1">Endc Status :</string>
   <string name="fiveg_hosted_mode_summary">Automatski odaberi najbolju mrežu radi uštede baterije</string>
@@ -1491,7 +1491,7 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="fiveg_icon_type1">Nr vrsta ikone :</string>
   <string name="fiveg_info">Prikaz informacija o 5G</string>
   <string name="fiveg_infos">5G informacije</string>
-  <string name="fiveg_interruption_remind">"Izgleda da vaša SIM %s kartica ne podržava 5G SA usluge. Kontaktirajte svog operatera za više informacija."</string>
+  <string name="fiveg_interruption_remind">"Izgleda da vaša SIM %s kartica ne podržava 5G SA usluge. Kontaktirajte svog davatelja usluga za više informacija."</string>
   <string name="fiveg_interruption_remind_title">"Ne mogu koristiti 5G usluge"</string>
   <string name="fiveg_network_config_type1">Vrsta mrežne konfiguracije:</string>
   <string name="fiveg_network_mode_default">Auto</string>
@@ -1499,8 +1499,8 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="fiveg_network_mode_sa_nsa">SA+NSA</string>
   <string name="fiveg_network_mode_title">Odaberite način 5G mreže</string>
   <string name="fiveg_network_title">5G mreže</string>
-  <string name="fiveg_nrca_switch_summary">Koristite agregaciju 5G operatera za bolju povezanost</string>
-  <string name="fiveg_nrca_switch_title">Agregacija 5G operatera</string>
+  <string name="fiveg_nrca_switch_summary">Koristite agregaciju 5G davatelja usluga za bolju povezanost</string>
+  <string name="fiveg_nrca_switch_title">Agregacija 5G davatelja usluga</string>
   <string name="fiveg_plmn_info_list1">PLMN popis podataka:</string>
   <string name="fiveg_power_secret_code_tip">Upravljajte ovime kroz Sigurnost - Baterija - 5G Štednja baterije</string>
   <string name="fiveg_power_switch_summary">Smanjite potrošnju energije za 5G povezivanje u određenim scenarijima</string>
@@ -1523,58 +1523,6 @@ Koristiti svejedno mobilne podatke?"</string>
   <string name="fiveg_upperlayer_indication1">Status indikacije gornjeg sloja:</string>
   <string name="flash_when_ring_summary">Koristi bljeskalicu za obavijesti o dolaznim pozivima</string>
   <string name="flash_when_ring_title">Bljeskalica i za pozive</string>
-  <string name="fmt_chinese_date">N月e</string>
-  <string name="fmt_date">D</string>
-  <string name="fmt_date_day">d</string>
-  <string name="fmt_date_long_month">MMMM</string>
-  <string name="fmt_date_long_month_day">d. MMMM</string>
-  <string name="fmt_date_long_year_month">MMMM yyyy.</string>
-  <string name="fmt_date_long_year_month_day">d. MMMM yyyy.</string>
-  <string name="fmt_date_numeric_day">d</string>
-  <string name="fmt_date_numeric_month">M</string>
-  <string name="fmt_date_numeric_month_day">d. M.</string>
-  <string name="fmt_date_numeric_year">yyyy</string>
-  <string name="fmt_date_numeric_year_month">M. yyyy.</string>
-  <string name="fmt_date_numeric_year_month_day">d. M. yyyy.</string>
-  <string name="fmt_date_short_month">MMM</string>
-  <string name="fmt_date_short_month_day">d. MMM</string>
-  <string name="fmt_date_short_year_month">MMM yyyy.</string>
-  <string name="fmt_date_short_year_month_day">d. MMM yyyy.</string>
-  <string name="fmt_date_time">D T</string>
-  <string name="fmt_date_time_timezone">D T z</string>
-  <string name="fmt_date_timezone">D z</string>
-  <string name="fmt_date_year">yyyy.</string>
-  <string name="fmt_time">T</string>
-  <string name="fmt_time_12hour">"h 'sati'"</string>
-  <string name="fmt_time_12hour_minute">h:mm</string>
-  <string name="fmt_time_12hour_minute_pm">h:mm a</string>
-  <string name="fmt_time_12hour_minute_second">h:mm:ms</string>
-  <string name="fmt_time_12hour_minute_second_millis">h:mm:ss.S</string>
-  <string name="fmt_time_12hour_minute_second_millis_pm">h:mm:ss.S a</string>
-  <string name="fmt_time_12hour_minute_second_pm">h:mm:ss a</string>
-  <string name="fmt_time_12hour_pm">ha</string>
-  <string name="fmt_time_24hour">"H 'sati'"</string>
-  <string name="fmt_time_24hour_minute">H:mm</string>
-  <string name="fmt_time_24hour_minute_second">H:mm:ss</string>
-  <string name="fmt_time_24hour_minute_second_millis">H:mm:ss.S</string>
-  <string name="fmt_time_millis">"S'ms'"</string>
-  <string name="fmt_time_minute">"m'min'"</string>
-  <string name="fmt_time_minute_second">"m'min' s's'"</string>
-  <string name="fmt_time_minute_second_millis">"m'min' s.S's'"</string>
-  <string name="fmt_time_second">"s's'"</string>
-  <string name="fmt_time_second_millis">"s.S's'"</string>
-  <string name="fmt_time_timezone">T z</string>
-  <string name="fmt_timezone">z</string>
-  <string name="fmt_weekday">W</string>
-  <string name="fmt_weekday_date">W, D</string>
-  <string name="fmt_weekday_date_time">W, D T</string>
-  <string name="fmt_weekday_date_time_timezone">W, D T z</string>
-  <string name="fmt_weekday_date_timezone">W, D z</string>
-  <string name="fmt_weekday_long">EEEE</string>
-  <string name="fmt_weekday_short">E</string>
-  <string name="fmt_weekday_time">W T</string>
-  <string name="fmt_weekday_time_timezone">W T z</string>
-  <string name="fmt_weekday_timezone">W z</string>
   <string name="fold_answer_pref_summary">Sklopite uređaj da automatski prihvatite dolazni poziv</string>
   <string name="fold_answer_pref_title">Sklopi za prihvaćanje poziva</string>
   <string name="forbidden_fakecell">"Ne povezuj se s lažnim baznim stanicama"</string>
@@ -1619,7 +1567,7 @@ Obratite se mobilnom operateru ako problem potraje."</string>
   <string name="get_pin2">Upišite PIN2</string>
   <string name="get_product_list_failed">"Ne mogu učitati popis"</string>
   <string name="get_purchase_history_failed">"Ne mogu dobiti povijest kupovine"</string>
-  <string name="get_smsc_address_error">"Ne mogu se spojiti na mrežu."</string>
+  <string name="get_smsc_address_error">"Ne mogu se povezati na mrežu."</string>
   <string name="get_smsc_address_timeout">Isteklo je vrijeme veze</string>
   <string name="get_use_history_failed">"Ne mogu dobiti povijest"</string>
   <string name="goPrivate">Na privatno</string>
@@ -1792,7 +1740,7 @@ Još uvijek možete upućivati hitne pozive.""</string>
   <string name="keep_wait_call_back">Nastavi s čekanjem</string>
   <string name="keywords_adb_wireless">adb, otklanjanje pogrešaka, razvoj</string>
   <string name="keywords_alarms_and_reminders">raspored, alarm, podsjetnik, sat</string>
-  <string name="keywords_carrier_settings_euicc">mobilni operater, esim, sim, euicc, promjena mobilnog operatera, dodavanje mobilnog operatera</string>
+  <string name="keywords_carrier_settings_euicc">mobilni operater, esim, sim, euicc, promjena mobilnog davatelja usluga, dodavanje mobilnog davatelja usluga</string>
   <string name="kr_emergency_111">Nacionalna sigurnost (%d)</string>
   <string name="kr_emergency_112">Policija (%d)</string>
   <string name="kr_emergency_113">Špijuni koji prijavljuju (%d)</string>
@@ -1843,7 +1791,7 @@ Još uvijek možete upućivati hitne pozive.""</string>
   <string name="label_ndp">Mrežni PIN za otključavanje SIM-a</string>
   <string name="label_ndp_nck">NCK otključavanje SIM mreže</string>
   <string name="label_nsdp">Podskup mreže SIM PIN otključavanja</string>
-  <string name="label_phoneid">SIM zaključan za operatera</string>
+  <string name="label_phoneid">SIM zaključan za davatelja usluga</string>
   <string name="label_puk">Unesite PUK</string>
   <string name="label_puk2_code">Unesite PUK2 kôd</string>
   <string name="label_rcdp">RUIM korporativni PIN otključavanja</string>
@@ -1892,9 +1840,9 @@ Pozivi hitnim službama nisu mogući putem Wi-Fi poziva.
 Uređaj se automatski prebacuje na mobilnu mrežu (2G/3G) radi upućivanja hitnog poziva.
 
 Pozivi hitnim službama mogući su samo u područjima pokrivenim mobilnom mrežom.""</string>
-  <string name="limited_sim_function_notification_message">Pozivi i podatkovne usluge operatera %1$s mogu biti blokirane dok upotrebljavate drugi SIM.</string>
+  <string name="limited_sim_function_notification_message">Pozivi i podatkovne usluge davatelja usluga %1$s mogu biti blokirane dok upotrebljavate drugi SIM.</string>
   <string name="limited_sim_function_notification_title">Ograničene funkcije SIM-a</string>
-  <string name="limited_sim_function_with_phone_num_notification_message">Pozivi i podatkovne usluge operatera %1$s mogu biti blokirane dok upotrebljavate broj %2$s.</string>
+  <string name="limited_sim_function_with_phone_num_notification_message">Pozivi i podatkovne usluge davatelja usluga %1$s mogu biti blokirane dok upotrebljavate broj %2$s.</string>
   <string name="list_language_dtitle">Jezici</string>
   <string name="list_language_summary">Odaberite jezik vijesti</string>
   <string name="list_language_title">Jezik</string>
@@ -1950,7 +1898,7 @@ za početak korištenja paketa dopune"</string>
   <string name="livetalk_unavaiable_info">Ova usluga je privremeno nedostupna</string>
   <string name="livetalk_user_config_title">SIM provjera</string>
   <string name="livetalk_version">Paket za dopunu verzija 0.9 | Beta</string>
-  <string name="livetalk_welcome_description_text">"• Uštedite 70% na troškovima poziva.• Zovite bilo koji telefon u svijetu, nema ograničenja operatera.• Nadopunite i počnite zvati, nema kompliciranih postavki."</string>
+  <string name="livetalk_welcome_description_text">"• Uštedite 70% na troškovima poziva.• Zovite bilo koji telefon u svijetu, nema ograničenja davatelja usluga.• Nadopunite i počnite zvati, nema kompliciranih postavki."</string>
   <string name="livetalk_welcome_notes_text">"Napomena: Svaki poziv zahtijeva 1KB mobilnih podataka; Usluga i kratki brojevi nisu podržani. Ako plaćate dolazne pozive, operater će vam naplatiti kada je roaming uključen. Vaš operater može naplatiti SMS korišten za potvrdu ovog telefonskog broja."</string>
   <string name="livetalk_white_list_number_title">Poziv bez korištenja paketa nadoplate</string>
   <string name="load_networks_progress">Pretraživanje…</string>
@@ -2068,7 +2016,7 @@ Uvijek koristi ovaj broj"</string>
   <string name="miuix_access_state_desc">Odabrano</string>
   <string name="miuix_accessibility_title">Naslov</string>
   <string name="miuix_alphabet_indexer_name">Traka indeksa</string>
-  <string name="miuix_appcompat_accessibility_collapse_state">Sažet</string>
+  <string name="miuix_appcompat_accessibility_collapse_state">Sažeto</string>
   <string name="miuix_appcompat_accessibility_expand_state">Prošireno</string>
   <string name="miuix_appcompat_accessibility_finish_edit_action_mode">Izlaz iz načina uređivanja</string>
   <string name="miuix_appcompat_accessibility_new_message">Nova obavijest</string>
@@ -2118,13 +2066,13 @@ Uvijek koristi ovaj broj"</string>
   <string name="mobile_data">"Mobilni podaci: "</string>
   <string name="mobile_data_activate_button">DODAJ PODATKE</string>
   <string name="mobile_data_activate_cancel_button">ODUSTANI</string>
-  <string name="mobile_data_activate_diag_message">Možda ćete trebati dodati podatke putem operatera %s</string>
+  <string name="mobile_data_activate_diag_message">Možda ćete trebati dodati podatke putem davatelja usluga %s</string>
   <string name="mobile_data_activate_diag_title">Želite li dodati podatke?</string>
-  <string name="mobile_data_activate_footer">Mobilne podatke ili roaminga paket možete dodati putem svojeg operatera %s.</string>
+  <string name="mobile_data_activate_footer">Mobilne podatke ili roaminga paket možete dodati putem svojeg davatelja usluga %s.</string>
   <string name="mobile_data_activate_prepaid">Više nema mobilnih podataka</string>
-  <string name="mobile_data_activate_prepaid_summary">Dodajte mobilne podatke putem operatera %s</string>
+  <string name="mobile_data_activate_prepaid_summary">Dodajte mobilne podatke putem davatelja usluga %s</string>
   <string name="mobile_data_activate_roaming_plan">Nema roaming paketa</string>
-  <string name="mobile_data_activate_roaming_plan_summary">Dodajte roaming paket putem operatera %s</string>
+  <string name="mobile_data_activate_roaming_plan_summary">Dodajte roaming paket putem davatelja usluga %s</string>
   <string name="mobile_data_alert">Promet podataka može se generirati na sekundarnoj kartici</string>
   <string name="mobile_data_always_on">Mobilni podaci uvijek aktivni</string>
   <string name="mobile_data_always_on_summary">Neka mobilni podaci uvijek budu aktivni, čak i kada je Wi-Fi aktivan (za brzo prebacivanje s jedne na drugu mrežu).</string>
@@ -2148,7 +2096,7 @@ Uvijek koristi ovaj broj"</string>
   <string name="mobile_special_network_optimization_config_summary">Inteligentno opažaj više scenarija u mreži kako bi se poboljšalo komunikacijsko iskustvo</string>
   <string name="mobile_special_network_optimization_config_title">Prilagodljivi način scene</string>
   <string name="mock_carrier_roaming_satellite_label">Lažno</string>
-  <string name="mock_carrier_roaming_satellite_string">Lažni način mobilnog operatera za slanje putem satelita (samo međuverzija programa za otklanjanje pogrešaka)</string>
+  <string name="mock_carrier_roaming_satellite_string">Lažni način mobilnog davatelja usluga za slanje putem satelita (samo međuverzija programa za otklanjanje pogrešaka)</string>
   <string name="mock_location_app">Odaberite aplikaciju za lažnu lokaciju</string>
   <string name="mock_location_app_not_set">Aplikacija za lažnu lokaciju nije postavljena</string>
   <string name="mock_location_app_set">Aplikacija za lažnu lokaciju: %1$s</string>
@@ -2224,7 +2172,7 @@ Uvijek koristi ovaj broj"</string>
   <string name="mr_system_route_name">Sustav</string>
   <string name="mr_user_route_category_name">Uređaji</string>
   <string name="msim_apn_not_set">Nije postavljeno</string>
-  <string name="msim_cmcc_dds_switch_not_support">"SIM kartice se ne mogu promjeniti zbog ograničenja operatera."</string>
+  <string name="msim_cmcc_dds_switch_not_support">"SIM kartice se ne mogu promjeniti zbog ograničenja davatelja usluga."</string>
   <string name="msim_default_setting">Zadane postavke</string>
   <string name="msim_disable_sim_card_btn_text">U redu</string>
   <string name="msim_disable_sim_card_summary_default_card">"Ova kartica je trenutno postavljena kao zadana SIM kartica. Ako je prestanete koristiti, nećete moći upućivati pozive ili koristiti mobilnu podatkovnu vezu. Možete zaustaviti ovu SIM karticu nakon postavljanja druge SIM kartice kao zadane."</string>
@@ -2261,7 +2209,7 @@ Uvijek koristi ovaj broj"</string>
   <string name="msim_setting_default_voice">Zadano za pozive za pozive</string>
   <string name="msim_setting_default_voice_description">SIM %d</string>
   <string name="msim_setting_install_virtual_sim_install">Instaliraj</string>
-  <string name="msim_setting_install_virtual_sim_message">Instalirajte Mi Carrier Services za kupnju SIM kartica i upravljanje planom vašeg mobilnog operatera.</string>
+  <string name="msim_setting_install_virtual_sim_message">Instalirajte Mi Carrier Services za kupnju SIM kartica i upravljanje planom vašeg mobilnog davatelja usluga.</string>
   <string name="msim_setting_install_virtual_sim_tip">Mi Carrier Services</string>
   <string name="msim_setting_no_sim_indicator">Nema SIM kartice</string>
   <string name="msim_setting_no_sim_number">Nije postavljeno</string>
@@ -2277,7 +2225,7 @@ Uvijek koristi ovaj broj"</string>
   <string name="msim_switch_data_conn_toast">SIM kartice su promijenjene. Vrsta mreže se promijenila.</string>
   <string name="msim_switch_data_conn_toast_for_h2xct">SIM utor 2 podržava samo GSM mreže. Poželjna vrsta mreža za ovaj utor je promijenjen na \"Samo 2G mreža\".</string>
   <string name="mtn_simlock_emergency">Hitna služba</string>
-  <string name="mtn_simlock_text_tip">Umetnuta SIM kartica ne ispunjava zahtjev. Prije korištenja telefona morate umetnuti SIM karticu propisanu ugovorom. Za pojedinosti kontaktirajte svog lokalnog operatera.</string>
+  <string name="mtn_simlock_text_tip">Umetnuta SIM kartica ne ispunjava zahtjev. Prije korištenja telefona morate umetnuti SIM karticu propisanu ugovorom. Za pojedinosti kontaktirajte svog lokalnog davatelja usluga.</string>
   <string name="mtrl_badge_numberless_content_description">Nova obavijest</string>
   <string name="mtrl_chip_close_icon_content_description">Ukloni %1$s</string>
   <string name="mtrl_exceed_max_badge_number_content_description">Više od %1$d novih obavijesti</string>
@@ -2331,7 +2279,7 @@ Uvijek koristi ovaj broj"</string>
   <string name="network_could_not_connect">Povezivanje nije uspjelo</string>
   <string name="network_disconnected">Veza je prekinuta</string>
   <string name="network_error_message">"Ne mogu se povezati na mrežu"</string>
-  <string name="network_error_message_livetalk">Pokušajte napraviti redoviti poziv. On će biti naplaćen od strane operatera.</string>
+  <string name="network_error_message_livetalk">Pokušajte napraviti redoviti poziv. On će biti naplaćen od strane davatelja usluga.</string>
   <string name="network_error_title">Pogreška mreže</string>
   <string name="network_forbidden">%s (zabranjeno)</string>
   <string name="network_global">Globalno</string>
@@ -2365,10 +2313,10 @@ Koristiti će se željena mreža umjesto toga."</string>
   <string name="network_unconnected_title">Pogreška mreže</string>
   <string name="network_unlock">Odblokiraj</string>
   <string name="networks">Mrežni operateri</string>
-  <string name="networks_title">Mobilne mreže</string>
+  <string name="networks_title">Odaberite davatelja usluga</string>
   <string name="newPin2Label">Novi PIN2</string>
   <string name="newPinLabel">Novi PIN</string>
-  <string name="new_arrears_sim_summary">Stanje na vašoj SIM kartici može biti nedovoljno ili podliježe mrežnim ograničenjima. Kontaktirajte svog operatera za više informacija.</string>
+  <string name="new_arrears_sim_summary">Stanje na vašoj SIM kartici može biti nedovoljno ili podliježe mrežnim ograničenjima. Kontaktirajte svog davatelja usluga za više informacija.</string>
   <string name="new_arrears_sim_title">"Ne mogu se povezati na internet"</string>
   <string name="new_password_label">Nova %d-znamenkasta zaporka</string>
   <string name="new_pin2_label">Novi PIN2</string>
@@ -2400,10 +2348,10 @@ Koristiti će se željena mreža umjesto toga."</string>
   <string name="no_sip_account_found">Na ovom telefonu nema računa za internetske pozive. Želite li ga dodati odmah?</string>
   <string name="no_sip_account_found_title">Nema računa za internetske pozive</string>
   <string name="no_unlock_chance_hint">"Nemate preostalih pokušaja.
-Kontaktirajte vašeg operatera."</string>
+Kontaktirajte vašeg davatelja usluga."</string>
   <string name="no_vm_number">Nedostaje broj govorne pošte</string>
   <string name="no_vm_number_msg">Na SIM kartici nije spremljen broj govorne pošte.</string>
-  <string name="no_voice_capability">"Nije moguće dohvatiti operatera. Pričekajte minutu ili dvije i pokušajte ponovno."</string>
+  <string name="no_voice_capability">"Nije moguće dohvatiti davatelja usluga. Pričekajte minutu ili dvije i pokušajte ponovno."</string>
   <string name="no_voip">"SIP pozivi nisu podržani"</string>
   <string name="no_volte">Nije moguće uputiti IMS poziv</string>
   <string name="no_volte_call_service_notification_content2_for_cbn">"Ne mogu upućivati pozive. HD glasovna usluga nije registrirana za SIM %d (China Broadnet)."</string>
@@ -2413,13 +2361,13 @@ Kontaktirajte vašeg operatera."</string>
   <string name="no_wifi_available_title">Nema Wi-Fi veze</string>
   <string name="noon">Podne</string>
   <string name="not_a_valid_port">Broj priključka trebao bi biti između %1$d i %2$d.</string>
-  <string name="not_activate_sim_card_content">"Paket nadoplate nije potvrđen za SIM karticu koju ste odabrali. Umjesto toga, pokušajte koristiti redovitu SIM za upućivanje tog poziva. Slijede vam regualarni troškovi vašeg operatera."</string>
+  <string name="not_activate_sim_card_content">"Paket nadoplate nije potvrđen za SIM karticu koju ste odabrali. Umjesto toga, pokušajte koristiti redovitu SIM za upućivanje tog poziva. Slijede vam regualarni troškovi vašeg davatelja usluga."</string>
   <string name="not_activate_sim_card_content_title">"Telefon nije potvrđen"</string>
   <string name="not_activate_sim_card_content_with_operator">"Paket nadoplate nije potvrđen za SIM karticu  %1$s(%2$s) koju ste odabrali. Pokušajte koristiti redovitu SIM za upućivanje tog poziva. Vaš opertaer će vam naplatiti ovaj poziv."</string>
   <string name="not_allowed">Vaša SIM kartica ne dopušta povezivanje s ovom mrežom.</string>
   <string name="not_default_data_content_description">Nije postavljeno za korištenje podataka</string>
   <string name="not_set">Nije postavljeno</string>
-  <string name="not_sufficient_funds_content">Stanje vašeg računa je prenisko. Umjesto toga, pokušajte koristiti redovitu SIM za upućivanje tog poziva. Slijede vam regualarni troškovi vašeg operatera.</string>
+  <string name="not_sufficient_funds_content">Stanje vašeg računa je prenisko. Umjesto toga, pokušajte koristiti redovitu SIM za upućivanje tog poziva. Slijede vam regualarni troškovi vašeg davatelja usluga.</string>
   <string name="not_sufficient_funds_content_title">Nedovoljno sredstava</string>
   <string name="not_support_forbidden_fakecell">"Vaš uređaj ne podržava zaštitu od lažnih baznih stanica na razini čipa."</string>
   <string name="not_support_message">"Paket nadopuna trenutno ne podržava takve brojeve. Možete umjesto toga pokušati uputiti redoviti poziv."</string>
@@ -2461,7 +2409,7 @@ Kontaktirajte vašeg operatera."</string>
   <string name="nr_usaged_operator">Mobilni operater</string>
   <string name="nr_usaged_used_time">Trajanje korištenja</string>
   <string name="nrca_need_reset">Ponovo pokrenite uređaj da biste primijenili promjene</string>
-  <string name="nrca_switch_summary">Koristite agregaciju 5G operatera za bolju povezanost</string>
+  <string name="nrca_switch_summary">Koristite agregaciju 5G davatelja usluga za bolju povezanost</string>
   <string name="nrca_switch_title">Koristi NRCA</string>
   <string name="number">Broj</string>
   <string name="numerous_emergency_numbers_title">Brojevi za hitne slučajeve</string>
@@ -2504,7 +2452,7 @@ Kontaktirajte vašeg operatera."</string>
   <string name="opened_dual_4g_confirm_prompt_with_sim">Samo SIM %1$s podržava 4G. Da biste bili sigurni da vaša SIM kartica radi normalno, dvostruki 4G je uključen.</string>
   <string name="operation_successfully">Radnja je uspjela!</string>
   <string name="operator">Operater</string>
-  <string name="operator_first">"Dati prioritet planu operatera"</string>
+  <string name="operator_first">"Dati prioritet planu davatelja usluga"</string>
   <string name="operator_first_mins_hint">xx minuta</string>
   <string name="operator_first_mins_none_summary">Paket nadoplate prvo</string>
   <string name="operator_first_mins_none_title">Sve minute potrošene</string>
@@ -2513,7 +2461,7 @@ Kontaktirajte vašeg operatera."</string>
   <string name="operator_first_sim_card_changed_summary">Resetiraj paket minuta</string>
   <string name="operator_first_sim_card_changed_title">Promjena SIM kartice</string>
   <string name="operator_first_title">Operator prvo</string>
-  <string name="operator_mins_first">"Dati prioritet planu operatera"</string>
+  <string name="operator_mins_first">"Dati prioritet planu davatelja usluga"</string>
   <string name="operator_mins_first_close">Isključi</string>
   <string name="operator_remain_mins">Paket minuta Operatora</string>
   <string name="optimization_settings_category">Optimizacija</string>
@@ -2912,7 +2860,7 @@ Vaša SIM kartica bit će izbrisana nakon još jednog neuspjelog pokušaja."</st
   <string name="puk_unlocked">Vaša je SIM kartica odblokirana. Telefon se odblokira…</string>
   <string name="purchase">Kupi</string>
   <string name="purchase_confirm">Kupi</string>
-  <string name="purchase_description_summary">"- Nazovite bilo koji telefon na svijetu, nema ograničenja mobilnog operatera. - Nema sukoba s vašim trenutnim planom. - Dopunite i započnite poziv. - Nema kompliciranih postavki."</string>
+  <string name="purchase_description_summary">"- Nazovite bilo koji telefon na svijetu, nema ograničenja mobilnog davatelja usluga. - Nema sukoba s vašim trenutnim planom. - Dopunite i započnite poziv. - Nema kompliciranih postavki."</string>
   <string name="purchase_description_title">O</string>
   <string name="purchase_limit">Dosegli ste ograničenje nadoplate</string>
   <string name="purchase_list">Povijest kupovine</string>
@@ -2955,7 +2903,7 @@ Vaša SIM kartica bit će izbrisana nakon još jednog neuspjelog pokušaja."</st
   <string name="radio_info_band_mode_label">Odaberite radijsku frekvenciju</string>
   <string name="radio_info_call_redirect_label">Preusmjeravanje poziva:</string>
   <string name="radio_info_call_status_label">Status glasovnog poziva:</string>
-  <string name="radio_info_carrier_id_label">ID operatera:</string>
+  <string name="radio_info_carrier_id_label">ID davatelja usluga:</string>
   <string name="radio_info_cell_info_refresh_rate">Stopa osvježavanja informacija u ćeliji:</string>
   <string name="radio_info_cellinfo_label">Sve informacije ćelija o mjerenju:</string>
   <string name="radio_info_current_network_label">Trenutačna mreža:</string>
@@ -3122,7 +3070,7 @@ UT sučelje: %5$s"</string>
   <string name="roaming_change_dds_notification">Promjena podatkovne SIM kartice u roamingu</string>
   <string name="roaming_change_dds_notification_text">Vaš podatkovni SIM je u roamingu. Prijeđite na lokalni SIM da biste izbjegli dodatne troškove.</string>
   <string name="roaming_change_dds_notification_title">Promijeni podatkovnu SIM karticu</string>
-  <string name="roaming_check_price_warning">Podatke o cijeni možete saznati od svojeg mrežnog operatera.</string>
+  <string name="roaming_check_price_warning">Podatke o cijeni možete saznati od svojeg mrežnog davatelja usluga.</string>
   <string name="roaming_customer_service_message_kr">Dodirnite za kontaktiranje korisničke podrške za roaming (+82-2-2190-0901). U inozemstvu je ovaj poziv besplatan.</string>
   <string name="roaming_customer_service_summary_kr">Besplatni pozivi u inozemstvo</string>
   <string name="roaming_customer_service_title_kr">Roaming korisnička podrška</string>
@@ -3267,7 +3215,7 @@ kako biste lopticu postavili u plavo područje"</string>
   <string name="satellite_management_title">Satelitska mreža</string>
   <string name="satellite_manual_band_label">Odaberite frekvenciju:</string>
   <string name="satellite_max_allowed_data_mode_label">način s maksimalnim dopuštenjem podataka:</string>
-  <string name="satellite_mobile_settings_summary">Podržava samo SIM kartice China Telecoma ili drugih podržanih operatera s omogućenim satelitom</string>
+  <string name="satellite_mobile_settings_summary">Podržava samo SIM kartice China Telecoma ili drugih podržanih davatelja usluga s omogućenim satelitom</string>
   <string name="satellite_mobile_settings_title">Omogući satelitsku komunikaciju</string>
   <string name="satellite_network_error">Došlo je do pogreške u satelitskoj komunikaciji. Pričekajte minutu ili dvije i ponovno pokrenite satelitske značajke.</string>
   <string name="satellite_not_show_again">"Ne prikazuj više"</string>
@@ -3443,7 +3391,7 @@ Otkazati usluge sada?"</string>
   <string name="sim_absent">Nema</string>
   <string name="sim_accounts">SIM računi</string>
   <string name="sim_activated">Provjereno</string>
-  <string name="sim_can_not_read">Utor za karticu %d može čitati samo SIM karticu MTN operatera</string>
+  <string name="sim_can_not_read">Utor za karticu %d može čitati samo SIM karticu MTN davatelja usluga</string>
   <string name="sim_card_activate">Provjera SIM kartice</string>
   <string name="sim_card_num">SIM %s</string>
   <string name="sim_card_summary_no_sim_card">Umetnite SIM karticu</string>
@@ -3551,7 +3499,7 @@ Potvrdite zadanu postavku računa za pozivanje."</string>
   <string name="smart_switch_dual_sim_summary">Automatsko prebacivanje između podatkovnih SIM kartica na temelju kvalitete mrežne veze i statusa uređaja</string>
   <string name="smart_switch_dual_sim_title">Prebacivanje između podatkovnih SIM kartica</string>
   <string name="sms_messages_title">SMS</string>
-  <string name="smsc_dialog_message">"Provjerite je li broj koji ste unijeli ispravan. U suprotnom nećete moći slati ni primati SMS. Za potvrdu vašeg SMSC broja kontaktirajte svog operatera."</string>
+  <string name="smsc_dialog_message">"Provjerite je li broj koji ste unijeli ispravan. U suprotnom nećete moći slati ni primati SMS. Za potvrdu vašeg SMSC broja kontaktirajte svog davatelja usluga."</string>
   <string name="sp_unlock_failed">SIM zahtjev otključavanja Davatelja usluga neuspješno.</string>
   <string name="sp_unlock_success">SIM otključavanje Davatelja usluga uspješno.</string>
   <string name="speed_label_fast">Brzo</string>
@@ -3562,7 +3510,7 @@ Potvrdite zadanu postavku računa za pozivanje."</string>
   <string name="speed_label_very_slow">Vrlo sporo</string>
   <string name="speed_limit_card_toast">"Potrošili ste podatke pune brzine. Brzina veze sada će biti ograničena."</string>
   <string name="speed_limit_sim_notification">Ograničenja brzine podataka</string>
-  <string name="speed_limit_sim_summary">"Dosegli ste podatkovno ograničenje vašeg plana. Brzina prijenosa podataka bit će uspoređena. Kontaktirajte svog operatera za detalje."</string>
+  <string name="speed_limit_sim_summary">"Dosegli ste podatkovno ograničenje vašeg plana. Brzina prijenosa podataka bit će uspoređena. Kontaktirajte svog davatelja usluga za detalje."</string>
   <string name="speed_limit_sim_title">Brzina podataka je ograničena</string>
   <string name="sports_news_settings">Vijesti iz sporta</string>
   <string name="srvcc_message">4G govorni poziv je prebačen na 2G/3G glasovni poziv, jer 4G mreža nije dostupna.</string>
@@ -3607,7 +3555,7 @@ Potvrdite zadanu postavku računa za pozivanje."</string>
   <string name="sum_common_call_settings">Dodatne postavke poziva</string>
   <string name="sum_cw_disabled">Obavijesti me tijekom poziva o dolaznim pozivima</string>
   <string name="sum_cw_enabled">Obavijesti me tijekom poziva o dolaznim pozivima</string>
-  <string name="sum_default_caller_id">Koristiti zadane postavke operatera za prikaz mog broja kod odlaznih poziva</string>
+  <string name="sum_default_caller_id">Koristiti zadane postavke davatelja usluga za prikaz mog broja kod odlaznih poziva</string>
   <string name="sum_fdn">Upravljanje brojeva za fiksno biranje</string>
   <string name="sum_fdn_change_pin">Promijeni PIN za FDN pristup</string>
   <string name="sum_fdn_manage_list">Upravljaj popisom telefonskih brojeva</string>
@@ -3804,7 +3752,7 @@ Sljedeće razdoblje počinje za ovoliko dana: %2$d (%3$s)"</string>
   <string name="transcode_user_control">Nadjačaj zadane postavke konvertiranja</string>
   <string name="transition_animation_scale_title">Brzina animacije prijelaza</string>
   <string name="transport_title">Vrsta transporta</string>
-  <string name="trigger_carrier_provisioning">Pokretanje usluga mobilnog operatera</string>
+  <string name="trigger_carrier_provisioning">Pokretanje usluga mobilnog davatelja usluga</string>
   <string name="tts_default_lang_summary">Postavlja jezik govora</string>
   <string name="tts_default_lang_title">Jezik</string>
   <string name="tts_default_pitch_summary">Utječe na ton sintetiziranog govora</string>
@@ -3867,8 +3815,8 @@ Sljedeće razdoblje počinje za ovoliko dana: %2$d (%3$s)"</string>
   <string name="uplmn_list_setting_add_plmn">Novi PLMN</string>
   <string name="uplmn_list_setting_title">Poželjne mreže</string>
   <string name="uplmn_numeric_is_empty">Unesite ID mreže</string>
-  <string name="uplmn_summary">Prikaži dostupne postavke mreže operatera u pojedinostima SIM kartice</string>
-  <string name="uplmn_title">Postavke mreže operatera</string>
+  <string name="uplmn_summary">Prikaži dostupne postavke mreže davatelja usluga u pojedinostima SIM kartice</string>
+  <string name="uplmn_title">Postavke mreže davatelja usluga</string>
   <string name="usb_audio_disable_routing">Isključi USB audiousmj.</string>
   <string name="usb_audio_disable_routing_summary">Isključi aut. usmjeravanje na USB audioperiferiju</string>
   <string name="use_current_account_creat_livetalk">Dalje</string>
@@ -3927,13 +3875,13 @@ Bilo koji korisnik može ažurirati aplikacije za sve ostale korisnike."</string
   <string name="vibrating_for_outgoing_call_accepted_summary">Omogućite način vibracije za prihvaćeni odlazni poziv</string>
   <string name="vibrating_for_outgoing_call_accepted_title">Prihvaćena je vibracija za odlazni poziv</string>
   <string name="vice_card_data_in_use_alert">Mogu se generirati dodatne naknade.</string>
-  <string name="vice_slot_volte_data_dialog_message">&lt;Data&gt;Čini se da je vaša trenutačna mrežna veza nestabilna. Možete se pokušati automatski prebacivati između podatkovnih SIM kartica. &lt;font color=#ff0000&gt;&lt;b&gt;Korištenje ove značajke može dovesti do dodatnih naknada operatera&lt;/b&gt;&lt;/font&gt;.&lt;/Data&gt;</string>
-  <string name="vice_slot_volte_data_dialog_message_ext">&lt;Data&gt;Čini se da je vaša trenutna mrežna veza nestabilna. Možete se pokušati automatski prebacivati između podatkovnih SIM kartica. &lt;font color=#ff0000&gt;&lt;b&gt;Korištenje ove značajke može stvoriti dodatne naknade operatera&lt;/b&gt;&lt;/font&gt;.&lt;/Data&gt;</string>
+  <string name="vice_slot_volte_data_dialog_message"><Data>Čini se da je vaša trenutna mrežna veza nestabilna. Možete pokušati s automatskim prebacivanjem između SIM kartica za prijenos podataka. &lt;font color=#ff0000>&lt;b>Korištenje ove značajke može dovesti do dodatnih troškova kod davatelja usluga&lt;/b>&lt;/font>.</Data></string>
+  <string name="vice_slot_volte_data_dialog_message_ext"><Data>Čini se da je vaša trenutna mrežna veza nestabilna. Možete pokušati s automatskim prebacivanjem između SIM kartica za prijenos podataka. &lt;font color=#ff0000>&lt;b>Korištenje ove značajke može dovesti do dodatnih troškova kod davatelja usluga&lt;/b>&lt;/font>.</Data></string>
   <string name="vice_slot_volte_data_dialog_open">Uključi</string>
-  <string name="vice_slot_volte_data_switch_prompt">Uređaj će se povezati s mobilnom podatkovnom mrežom pomoću sekundarne SIM kartice tijekom VoLTE poziva. To može generirati dodatne naknade za podatke. Kontaktirajte svog lokalnog operatera za pojedinosti o vašem planu podataka.</string>
+  <string name="vice_slot_volte_data_switch_prompt">Uređaj će se povezati s mobilnom podatkovnom mrežom pomoću sekundarne SIM kartice tijekom VoLTE poziva. To može generirati dodatne naknade za podatke. Kontaktirajte svog lokalnog davatelja usluga za pojedinosti o vašem planu podataka.</string>
   <string name="vice_slot_volte_data_switch_summary">Tijekom VoLTE poziva, uređaj će se povezati s mobilnom podatkovnom mrežom pomoću sekundarne SIM kartice</string>
   <string name="vice_slot_volte_data_switch_title">Koristi mobilne podatke tijekom VoLTE poziva na sekundarnoj SIM kartici</string>
-  <string name="video_calling_settings_title">Videopozivanje putem mobilnog operatera</string>
+  <string name="video_calling_settings_title">Videopozivanje putem mobilnog davatelja usluga</string>
   <string name="video_calling_value">Videopozivi:</string>
   <string name="vilte_srvcc_tip">Zbog mreže, prebačeno na glasovni poziv.</string>
   <string name="vilte_to_voice_call">Prebačeno na glasovni poziv</string>
@@ -3962,7 +3910,7 @@ Obratite se mobilnom operateru ako problem potraje."</string>
   <string name="voice_service_cannot_call_notification_title">"Nije moguće upućivati pozive u trenutnoj mreži"</string>
   <string name="voice_service_switch_summary">Uključite se da biste mogli koristiti funkciju VoLTE poziva u VoLTE mrežama</string>
   <string name="voice_service_switch_title">Koristi VoLTE usluge poziva</string>
-  <string name="voice_service_warning_dialog_body">"Ovaj uređaj podržava VoLTE pozive u 4G mrežama. Provjerite da li li mreže s kojima je uređaj povezan podržavaju tu funkciju. VoLTE usluge pruža vaš mobilni operater. Kontaktirajte svog lokalnog operatera kako biste saznali je li VoLTE podržan u vašem području.
+  <string name="voice_service_warning_dialog_body">"Ovaj uređaj podržava VoLTE pozive u 4G mrežama. Provjerite da li li mreže s kojima je uređaj povezan podržavaju tu funkciju. VoLTE usluge pruža vaš mobilni operater. Kontaktirajte svog lokalnog davatelja usluga kako biste saznali je li VoLTE podržan u vašem području.
 
 Ako vidite _ na traci statusa, VoLTE pozivi nisu dostupni. Ako ne možete upućivati ili primati pozive, ili ako su vaši pozivi prekinuti, provjerite je li vaša mreža kompatibilna s VoLTE-om.
 
@@ -4008,7 +3956,7 @@ Ovaj uređaj nema slušalicu. Možete se prebaciti na handsfree način ili koris
   <string name="volte_switch_globalization_prompt">Ova mobilna mreža nije potvrđena za VoLTE na ovom uređaju. Uključivanje ove značajke može utjecati na trajanje baterije, pozive, poruke, govornu poštu i upotrebu mobilnih podataka.</string>
   <string name="volte_switch_globalization_prompt_title">Pažnja</string>
   <string name="volte_switch_not_support_summary">"VoLTE pozivi nisu podržani za mobilne podatke SIM kartice."</string>
-  <string name="volte_switch_not_support_summary2">"VoLTE pozivi nisu podržani od strane operatera."</string>
+  <string name="volte_switch_not_support_summary2">"VoLTE pozivi nisu podržani od strane davatelja usluga."</string>
   <string name="volte_switch_summary">Koristite VoLTE za poboljšanje kvalitete govornih poziva</string>
   <string name="volte_switch_summary2">Potvrdite da vaš mobilni operater podržava tu značajku prije uključivanja. Inače može utjecati na redovne pozive.</string>
   <string name="volte_switch_title">Koristite VoLTE</string>
@@ -4271,7 +4219,7 @@ Pohrana vjerodajnica možda neće omogućena"</string>
   <string name="xdivert_title">X-Divert</string>
   <string name="xiaoai_assistant_setting_title">Mi AI pomoćnik za pozivanje</string>
   <string name="xingwang_satellite_findout_settings_title">O komunikaciji sa satelitom Tiantong</string>
-  <string name="xingwang_satellite_mobile_settings_summary">Podržavaju samo SIM kartice tvrtke China Telecom ili drugih podržanih satelitskih operatera.</string>
+  <string name="xingwang_satellite_mobile_settings_summary">Podržavaju samo SIM kartice tvrtke China Telecom ili drugih podržanih satelitskih davatelja usluga.</string>
   <string name="xingwang_satellite_mobile_settings_title">Omogući satelitsku komunikaciju.</string>
   <string name="xingwang_satellite_privacy_withdrawal_setting">Otkaži usluge satelitske komunikacije Tiantong.</string>
   <string name="yesterday">Jučer</string>

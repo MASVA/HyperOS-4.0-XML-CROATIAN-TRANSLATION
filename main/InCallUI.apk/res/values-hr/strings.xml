@@ -36,7 +36,16 @@
   <string name="actionbar_button_up_description">Natrag</string>
   <string name="afternoon">Poslijepodne</string>
   <string name="ai_assist_auto_replying">AI trenutačno odgovara</string>
+  <string name="ai_assist_content_generated_by_ai">Generirano pomoću umjetne inteligencije</string>
+  <string name="ai_assist_dialing">Pozivanje…</string>
   <string name="ai_assist_enable_auto_reply">Odgovori pomoću AI-a</string>
+  <string name="ai_assist_mode_ai_answer">Odgovori pomoću umjetne inteligencije</string>
+  <string name="ai_assist_mode_ai_answer_desc">Prepustite umjetnoj inteligenciji odgovaranje na pozive dostavnih službi i telemarketera</string>
+  <string name="ai_assist_mode_call_subtitle">Titlovi</string>
+  <string name="ai_assist_mode_call_subtitle_desc">Pretvaranje govora u tekst tijekom poziva</string>
+  <string name="ai_assist_mode_typing_reply">Unos teksta</string>
+  <string name="ai_assist_mode_typing_reply_desc">Upišite svoj odgovor, a umjetna inteligencija će ga izgovoriti sugovorniku</string>
+  <string name="ai_assist_more_common_words">Više fraza</string>
   <string name="ai_assist_number_keyboard">Numerička tipkovnica</string>
   <string name="ai_assist_reply_input_hint">Unesite tekst</string>
   <string name="ai_assist_send_reply">Pošalji odgovor</string>

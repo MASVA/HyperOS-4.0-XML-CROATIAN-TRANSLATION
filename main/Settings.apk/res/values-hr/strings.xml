@@ -127,9 +127,9 @@
   <string name="accessibility_autoclick_main_switch_title">Koristi automatski klik</string>
   <string name="accessibility_autoclick_medium_summary">0,6 sekundi</string>
   <string name="accessibility_autoclick_medium_title">Srednje</string>
-  <string name="accessibility_autoclick_navigation_message">Za jednostavan povratak, otvaranje početnog zaslona i promjenu aplikacije prilikom upotrebe automatskog klikanja koristite navigaciju pomoću tri gumba umjesto navigacije pokretima</string>
+  <string name="accessibility_autoclick_navigation_message">Za jednostavan povratak, otvaranje početnog zaslona i promjenu aplikacije prilikom upotrebe automatskog klikanja koristite navigaciju pomoću tri tipke umjesto navigacije pokretima</string>
   <string name="accessibility_autoclick_navigation_settings">Postavke navigacije</string>
-  <string name="accessibility_autoclick_navigation_title">Automatski klik bolje funkcionira s navigacijom pomoću tri gumba</string>
+  <string name="accessibility_autoclick_navigation_title">Automatski klik bolje funkcionira s navigacijom pomoću tri tipke</string>
   <string name="accessibility_autoclick_preference_title">Automatski klik (vrijeme zadržavanja)</string>
   <string name="accessibility_autoclick_seekbar_desc">Trajanje automatskog klika</string>
   <string name="accessibility_autoclick_short_summary">0,2 sekunde</string>
@@ -143,7 +143,7 @@
   1. Otvorite postavke pristupačnosti.
   2. Odaberite značajku i dodirnite prečac.
   3. Odaberite tipku za pristup značajci.""</string>
-  <string name="accessibility_button_disabled_button_mode_summary">Nije dostupno tijekom korištenja načina gumba navigacijske trake.</string>
+  <string name="accessibility_button_disabled_button_mode_summary">Nije dostupno tijekom korištenja načina tipke navigacijske trake.</string>
   <string name="accessibility_button_fade_summary">Nakon nekoliko sekundi blijedi kako biste lakše mogli vidjeti zaslon</string>
   <string name="accessibility_button_fade_title">Blijedi kad se ne koristi</string>
   <string name="accessibility_button_gesture_about_title">O tipki i pokretu za pristupačnost</string>
@@ -1453,10 +1453,10 @@ Aplikacije za koje je ta postavka isključena upotrebljavat će standardnu opcij
   <string name="appfunc_desc_apps_other_settings_default_apps_opening_links">Upravljanje zadanim pravilima otvaranja veze</string>
   <string name="appfunc_desc_biometric_and_security_face">Otključavanje licem: prijavite se i upravljajte otključavanjem licem</string>
   <string name="appfunc_desc_biometric_and_security_fingerprint">Otključavanje otiskom prsta: prijavite i upravljajte otključavanjem otiskom prsta</string>
-  <string name="appfunc_desc_biometric_and_security_main">Otisak prsta, podaci o licu i zaključavanje zaslona: Upravljajte metodama biometrijske provjere autentičnosti uključujući otključavanje otiskom prsta, otključavanje licem, postavke zaključavanja zaslona i lozinku za zaštitu privatnosti</string>
+  <string name="appfunc_desc_biometric_and_security_main">Otisak prsta, podaci o licu i zaključavanje zaslona: Upravljajte metodama biometrijske provjere autentičnosti uključujući otključavanje otiskom prsta, otključavanje licem, postavke zaključavanja zaslona i zaporku za zaštitu privatnosti</string>
   <string name="appfunc_desc_biometric_and_security_privacy_password">Zaporka za zaštitu privatnosti: Postavite zaporku za zaključavanje aplikacije i zaštitu privatnosti</string>
-  <string name="appfunc_desc_biometric_and_security_screen">Stranica s biometrijskim i sigurnosnim postavkama: upravljajte otiskom prsta, licem, zaključavanjem zaslona i lozinkom za privatnost</string>
-  <string name="appfunc_desc_biometric_and_security_screen_lock">Zaključavanje zaslona: Postavite način zaključavanja zaslona (uzorak, PIN, lozinka)</string>
+  <string name="appfunc_desc_biometric_and_security_screen">Stranica s biometrijskim i sigurnosnim postavkama: upravljajte otiskom prsta, licem, zaključavanjem zaslona i zaporkom za privatnost</string>
+  <string name="appfunc_desc_biometric_and_security_screen_lock">Zaključavanje zaslona: Postavite način zaključavanja zaslona (uzorak, PIN, zaporka)</string>
   <string name="appfunc_desc_bluetooth">Upravljanje Bluetooth vezama i postavkama uređaja.</string>
   <string name="appfunc_desc_bluetooth_advanced">Konfigurirajte napredne opcije Bluetootha</string>
   <string name="appfunc_desc_bluetooth_blacklist">Upravljajte popisom blokiranih Bluetooth uređaja. Blokirani uređaji ne mogu se povezati s ovim telefonom.</string>
@@ -1473,7 +1473,7 @@ Aplikacije za koje je ta postavka isključena upotrebljavat će standardnu opcij
   <string name="appfunc_desc_bluetooth_unlock_screen">Otključavanje Bluetooth uređaja: otključajte svoj telefon kada je pouzdani Bluetooth uređaj povezan ili u blizini</string>
   <string name="appfunc_desc_camera_grip">Postavke pribora za držač kamere. Mijenja samo konfiguraciju držača kamere u aplikaciji Postavke. NE upravlja niti pokreće aplikaciju kamere. Nije povezano s dvostrukim pritiskom na gumb za uključivanje/isključivanje. Držač kamere mora biti spojen.</string>
   <string name="appfunc_desc_camera_grip_camera_mode">Način rada kamere za držač kamere. Postavite zadani način rada kamere za pribor za držač kamere. Put: Postavke &gt; Držač kamere &gt; Način rada kamere. Mijenja samo postavke držača kamere. Nije povezano s aplikacijom kamere.</string>
-  <string name="appfunc_desc_camera_grip_quick_launch">Brzo pokretanje držača kamere. Postavite ponašanje pokretanja gumba okidača za pribor za držač kamere. Put: Postavke &gt; Držač kamere &gt; Brzo pokretanje. Mijenja samo postavke držača kamere. Nije povezano s dvostrukim pritiskom tipke za uključivanje ili brzim pokretima.</string>
+  <string name="appfunc_desc_camera_grip_quick_launch">Brzo pokretanje držača kamere. Postavite ponašanje pokretanja tipke okidača za pribor za držač kamere. Put: Postavke &gt; Držač kamere &gt; Brzo pokretanje. Mijenja samo postavke držača kamere. Nije povezano s dvostrukim pritiskom tipke za uključivanje ili brzim pokretima.</string>
   <string name="appfunc_desc_continuity_app_list">Popis aplikacija koje podržavaju kontinuitet nakon preklapanja, s njihovim pojedinačnim stanjima prebacivanja.</string>
   <string name="appfunc_desc_continuity_app_switch">Prebacivanje kontinuiteta za određenu aplikaciju nakon preklapanja.</string>
   <string name="appfunc_desc_continuity_display_status">Postavite ponašanje vanjskog zaslona nakon preklapanja: prikažite zaključani zaslon ili izravno isključite zaslon.</string>
@@ -1554,9 +1554,9 @@ Aplikacije za koje je ta postavka isključena upotrebljavat će standardnu opcij
   <string name="appfunc_desc_more_connectivity_options_nfc_on_or_off">Uključite ili isključite NFC</string>
   <string name="appfunc_desc_more_connectivity_options_payment_default">Postavite zadanu aplikaciju za NFC plaćanje</string>
   <string name="appfunc_desc_more_connectivity_options_printing">Upravljajte bežičnim pisačem i zadacima ispisa</string>
-  <string name="appfunc_desc_safe_keyboard">Omogućite sigurnu tipkovnicu za unos lozinki kako biste spriječili da metode unosa trećih strana ukradu lozinku</string>
-  <string name="appfunc_desc_safe_keyboard_enable">Uključite ili isključite sigurnu tipkovnicu. Postavka „true” (uključeno) omogućuje automatsko korištenje sigurne tipkovnice pri unosu lozinki kako bi se spriječilo da metode unosa trećih strana ukradu lozinku; postavka „false” (isključeno) onemogućuje tu značajku. Dostupno samo na podržanim uređajima u verziji softvera za kinesko tržište.</string>
-  <string name="appfunc_desc_screen_lock_screen">Status i radnje vezane uz lozinku za zaključani zaslon (postavljanje/promjena/onemogućavanje/brisanje povijesti lozinki za zaključani zaslon ili lozinki za privatnost)</string>
+  <string name="appfunc_desc_safe_keyboard">Omogućite sigurnu tipkovnicu za unos zaporki kako biste spriječili da metode unosa trećih strana ukradu zaporku</string>
+  <string name="appfunc_desc_safe_keyboard_enable">Uključite ili isključite sigurnu tipkovnicu. Postavka „true” (uključeno) omogućuje automatsko korištenje sigurne tipkovnice pri unosu zaporki kako bi se spriječilo da metode unosa trećih strana ukradu zaporku; postavka „false” (isključeno) onemogućuje tu značajku. Dostupno samo na podržanim uređajima u verziji softvera za kinesko tržište.</string>
+  <string name="appfunc_desc_screen_lock_screen">Status i radnje vezane uz zaporku za zaključani zaslon (postavljanje/promjena/onemogućavanje/brisanje povijesti zaporki za zaključani zaslon ili zaporki za privatnost)</string>
   <string name="appfunc_desc_screen_time_today">Ukupno vrijeme korištenja zaslona danas. Format: Xh Ym</string>
   <string name="appfunc_desc_screen_time_usage">"Prikazuje statistiku današnjeg vremena korištenja zaslona, ​​rangira aplikacije prema trajanju korištenja i omogućuje pregled detaljnih zapisa o korištenju aplikacija. Odgovara na korisničke upite poput „koliko dugo sam koristio telefon”, „koje sam aplikacije danas koristio” ili „vrijeme korištenja zaslona”."</string>
   <string name="appfunc_desc_screen_time_week">Ukupno vrijeme korištenja zaslona tijekom posljednjih 7 dana. Format: Xh Ym</string>
@@ -1614,13 +1614,13 @@ Aplikacije za koje je ta postavka isključena upotrebljavat će standardnu opcij
   <string name="appfunc_hint_fingerprint_rename">Preimenovanje registriranog otiska prsta; prelazak na biometrijske postavke</string>
   <string name="appfunc_hint_fingerprint_scenario_app_lock">Je li omogućeno otključavanje otiskom prsta za zaključavanje aplikacija</string>
   <string name="appfunc_hint_fingerprint_scenario_keyguard">Je li omogućeno otključavanje otiskom prsta za zaključani zaslon</string>
-  <string name="appfunc_hint_fingerprint_scenario_privacy_password">Je li omogućeno otključavanje otiskom prsta za lozinku za privatnost</string>
-  <string name="appfunc_hint_privacy_password_switch">Status lozinke za privatnost: provjera je li korisnik omogućio zaštitu lozinkom za privatnost</string>
-  <string name="appfunc_hint_screen_lock_change">Promjena lozinke za zaključavanje zaslona; prelazak na biometrijske postavke</string>
-  <string name="appfunc_hint_screen_lock_clear_history">Brisanje povijesti lozinki za zaključavanje zaslona; prelazak na biometrijske postavke</string>
-  <string name="appfunc_hint_screen_lock_disable">Onemogućivanje lozinke za zaključavanje zaslona; prelazak na biometrijske postavke</string>
-  <string name="appfunc_hint_screen_lock_set">Postavljanje lozinke za zaključavanje zaslona; prelazak na biometrijske postavke</string>
-  <string name="appfunc_hint_screen_lock_state">Status zaključavanja zaslona: provjera je li postavljena lozinka za zaključavanje zaslona</string>
+  <string name="appfunc_hint_fingerprint_scenario_privacy_password">Je li omogućeno otključavanje otiskom prsta za zaporku za privatnost</string>
+  <string name="appfunc_hint_privacy_password_switch">Status zaporke za privatnost: provjera je li korisnik omogućio zaštitu zaporkom za privatnost</string>
+  <string name="appfunc_hint_screen_lock_change">Promjena zaporke za zaključavanje zaslona; prelazak na biometrijske postavke</string>
+  <string name="appfunc_hint_screen_lock_clear_history">Brisanje povijesti zaporki za zaključavanje zaslona; prelazak na biometrijske postavke</string>
+  <string name="appfunc_hint_screen_lock_disable">Onemogućivanje zaporke za zaključavanje zaslona; prelazak na biometrijske postavke</string>
+  <string name="appfunc_hint_screen_lock_set">Postavljanje zaporke za zaključavanje zaslona; prelazak na biometrijske postavke</string>
+  <string name="appfunc_hint_screen_lock_state">Status zaključavanja zaslona: provjera je li postavljena zaporka za zaključavanje zaslona</string>
   <string name="appfunc_name_available_input_methods">Dostupni načini unosa</string>
   <string name="appfunc_name_battery_capacity">Kapacitet baterije</string>
   <string name="appfunc_name_bluetooth_unlock_state">Status otključavanja putem Bluetooth uređaja</string>
@@ -1641,10 +1641,10 @@ Aplikacije za koje je ta postavka isključena upotrebljavat će standardnu opcij
   <string name="appfunc_name_fingerprint_rename">Preimenuj otisak prsta</string>
   <string name="appfunc_name_fingerprint_scenario_app_lock">Otključavanje otiskom prsta za zaključavanje aplikacije</string>
   <string name="appfunc_name_fingerprint_scenario_keyguard">Otključavanje otiskom prsta za zaključavanje tipkovnice</string>
-  <string name="appfunc_name_fingerprint_scenario_privacy_password">Otključavanje otiskom prsta za lozinku za privatnost</string>
-  <string name="appfunc_name_privacy_password_switch">Prebacivanje lozinke za privatnost</string>
+  <string name="appfunc_name_fingerprint_scenario_privacy_password">Otključavanje otiskom prsta za zaporku za privatnost</string>
+  <string name="appfunc_name_privacy_password_switch">Prebacivanje zaporke za privatnost</string>
   <string name="appfunc_name_screen_lock_change">Promijeni zaključavanje zaslona</string>
-  <string name="appfunc_name_screen_lock_clear_history">Izbriši povijesnu lozinku za zaključavanje zaslona</string>
+  <string name="appfunc_name_screen_lock_clear_history">Izbriši povijesnu zaporku za zaključavanje zaslona</string>
   <string name="appfunc_name_screen_lock_disable">Onemogući zaključavanje zaslona</string>
   <string name="appfunc_name_screen_lock_set">Postavi zaključavanje zaslona</string>
   <string name="appfunc_name_screen_lock_state">Stanje zaključavanja zaslona</string>
@@ -3592,10 +3592,10 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="button_label_confirmation_of_system_locale_change">Promijeni</string>
   <string name="button_light_timeout">Trajanje osvjetljenja tipaka</string>
   <string name="button_navigation_settings_activity_title">Navigacija pomoću tipke</string>
-  <string name="button_navigation_settings_button_description">Postavke navigacije pomoću gumba</string>
-  <string name="button_navigation_settings_extra_button_hint">otvorite postavke navigacije pomoću gumba</string>
-  <string name="button_navigation_settings_order_title">Redoslijed gumba</string>
-  <string name="button_navigation_settings_page_purpose">Omogućuje korisnicima odabir redoslijeda navigacijskih gumba (Natrag, Početna, Nedavne) na navigacijskoj traci.</string>
+  <string name="button_navigation_settings_button_description">Postavke navigacije pomoću tipke</string>
+  <string name="button_navigation_settings_extra_button_hint">otvorite postavke navigacije pomoću tipke</string>
+  <string name="button_navigation_settings_order_title">Redoslijed tipki</string>
+  <string name="button_navigation_settings_page_purpose">Omogućuje korisnicima odabir redoslijeda navigacijskih tipki (Natrag, Početna, Nedavne) na navigacijskoj traci.</string>
   <string name="button_next">Dalje</string>
   <string name="button_normal_text">Regularna tipka</string>
   <string name="button_ok">U redu</string>
@@ -5291,7 +5291,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="device_theme">Tema uređaja</string>
   <string name="device_total_memory">"Ukupna pohrana "</string>
   <string name="device_trackpad_settings_summary">Prilagodba pokazivača, radnje pomoću klika, pomicanje</string>
-  <string name="device_unlock_pref_screen_purpose">Omogućuje korisnicima upravljanje postavkama zaključavanja zaslona. To uključuje postavljanje ili izmjenu vjerodajnica za uređaj, poput PIN-a ili lozinke, kao i upravljanje biometrijskim podacima i drugim sredstvima za autentifikaciju (npr. satovima) te povezanim postavkama za svaki od tih načina autentifikacije.</string>
+  <string name="device_unlock_pref_screen_purpose">Omogućuje korisnicima upravljanje postavkama zaključavanja zaslona. To uključuje postavljanje ili izmjenu vjerodajnica za uređaj, poput PIN-a ili zaporke, kao i upravljanje biometrijskim podacima i drugim sredstvima za autentifikaciju (npr. satovima) te povezanim postavkama za svaki od tih načina autentifikacije.</string>
   <string name="device_unlock_subpage_screen_preconditions">Zahtijeva da podaci o otključavanju uređaja budu dostupni u Sigurnosnom centru.</string>
   <string name="device_unlock_subpage_screen_unavailable">Sigurnosnom centru nisu prijavljeni podaci o otključavanju uređaja.</string>
   <string name="device_unlock_subpage_title">Otključavanje uređaja</string>
@@ -7194,7 +7194,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="gesture_swipe_down_fingerprint_screen_hardware_unsupported">Ovaj uređaj ne podržava hardver za otisak prsta.</string>
   <string name="gesture_swipe_down_fingerprint_screen_preconditions">Uređaj mora imati hardver za otisak prsta.</string>
   <string name="gesture_swipe_down_fingerprint_screen_purpose">Omogućuje korisniku da omogući ili onemogući gestu prevlačenja prsta prema dolje na senzoru otiska prsta za otvaranje ploče s obavijestima</string>
-  <string name="gesture_system_navigation_input_summary_purpose">Omogućuje korisnicima odabir željene metode navigacije sustavom, odabirom između gesti ili rasporeda s tri gumba.</string>
+  <string name="gesture_system_navigation_input_summary_purpose">Omogućuje korisnicima odabir željene metode navigacije sustavom, odabirom između gesti ili rasporeda s tri tipke.</string>
   <string name="gesture_tap_footer">&lt;annotation link="link"&gt;Postavke&lt;/annotation&gt;</string>
   <string name="gesture_tap_on_summary"></string>
   <string name="gesture_tap_purpose">"Omogućuje gestu za provjeru vremena uređaja, obavijesti i drugih informacija, dodirom zaslona uređaja."</string>
@@ -7771,7 +7771,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="ime_security_warning">%1$s može snimati sve što unosite, uključujući zaporke, brojeve kreditnih kartica i druge osobne podatke.</string>
   <string name="ime_security_warning_global">Načini unosa možda će moći prikupiti sav tekst koji upisujete, uključujući osobne podatke poput zaporke i brojeva kreditnih kartica. Koristiti %1$s?</string>
   <string name="ime_security_warning_title_global">Uključivanje tipkovnice</string>
-  <string name="ime_switcher_button_in_navbar_summary">Dopusti prikaz gumba za promjenu tipkovnice na navigacijskoj traci kad se odabere polje za unos</string>
+  <string name="ime_switcher_button_in_navbar_summary">Dopusti prikaz tipke za promjenu tipkovnice na navigacijskoj traci kad se odabere polje za unos</string>
   <string name="ime_switcher_button_in_navbar_title">Prikaži tipku za promjenu tipkovnice</string>
   <string name="imei_info_purpose">Međunarodni identifikator mobilne opreme (IMEI) za prvi utor za SIM karticu</string>
   <string name="imei_information_summary">Relativne informacije IMEI-ja</string>
@@ -8160,7 +8160,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="keywords_blur_switch">efekti zamućenja</string>
   <string name="keywords_bold_text">Visoki kontrast, slabovidnost, podebljani font, podebljano</string>
   <string name="keywords_button_navigation_settings">navigacija, tipka početnog zaslona</string>
-  <string name="keywords_button_navigation_settings_order">Redoslijed gumba, premještanje gumba, način rada za lijevu ruku, način rada za desnu ruku</string>
+  <string name="keywords_button_navigation_settings_order">Redoslijed tipke, premještanje tipke, način rada za lijevu ruku, način rada za desnu ruku</string>
   <string name="keywords_cards_passes">kartice, propusnice</string>
   <string name="keywords_change_nfc_tag_apps_state">nfc, oznaka, čitač</string>
   <string name="keywords_change_wifi_state">wifi, wi-fi, promjena, upravljanje</string>
@@ -10405,7 +10405,7 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="mouse_scrolling_speed_make_faster_description">Ubrzajte pomicanje</string>
   <string name="mouse_scrolling_speed_make_slower_description">Usporite pomicanje</string>
   <string name="mouse_settings">Miš</string>
-  <string name="mouse_settings_summary">Brzina pokazivača, zamjena gumba, gumb prilagodba</string>
+  <string name="mouse_settings_summary">Brzina pokazivača, zamjena tipke, gumb prilagodba</string>
   <string name="mouse_swap_primary_button">Zamijeni primarnu tipku miša</string>
   <string name="mouse_swap_primary_button_summary">Koristite lijevu tipku miša kao desnu</string>
   <string name="move_app">Premjesti</string>
@@ -10678,8 +10678,8 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="nav_tutorial_button_description">Tipka za pokretanje vodiča za navigaciju pokretima. Dvaput dodirnite za aktiviranje.</string>
   <string name="navbar_back_button">Natrag</string>
   <string name="navbar_home_button">Početna</string>
-  <string name="navbar_order_preference_default_purpose">Je li redoslijed navigacijskih gumba postavljen kao: Natrag, Početni, Nedavne aplikacije</string>
-  <string name="navbar_order_preference_reverse_purpose">Je li redoslijed navigacijskih gumba postavljen kao: Nedavne aplikacije, Početni, Natrag</string>
+  <string name="navbar_order_preference_default_purpose">Je li redoslijed navigacijskih tipke postavljen kao: Natrag, Početni, Nedavne aplikacije</string>
+  <string name="navbar_order_preference_reverse_purpose">Je li redoslijed navigacijskih tipke postavljen kao: Nedavne aplikacije, Početni, Natrag</string>
   <string name="navbar_recent_button">Nedavno</string>
   <string name="navigation_guide_app_quick_switch_hide_line_summary">Povucite prema gore s donje strane zaslona, a zatim povucite prstom ulijevo ili udesno</string>
   <string name="navigation_guide_app_quick_switch_summary">Povucite prstom ulijevo ili udesno s indikatora cijelog zaslona ili dna zaslona</string>
@@ -14536,7 +14536,7 @@ Nećete izgubiti nikakve podatke aplikacije."</string>
   <string name="show_operator_name_title">Naziv mreže</string>
   <string name="show_owner_info_on_lockscreen_label">Prikaži informacije o vlasniku na Zaklj. zaslonu</string>
   <string name="show_password">Prikaži zaporke</string>
-  <string name="show_password_purpose">Određuje hoće li se lozinke nakratko prikazati tijekom njihovog unosa.</string>
+  <string name="show_password_purpose">Određuje hoće li se zaporke nakratko prikazati tijekom njihovog unosa.</string>
   <string name="show_password_summary">Znakovi se nakratko prikazuju tijekom unosa</string>
   <string name="show_profile_info_on_lockscreen_label">Prikaži informacije profila na Zaklj. zaslonu</string>
   <string name="show_refresh_rate">Prikaži učestalost osvježavanja</string>
@@ -16439,7 +16439,7 @@ PIN možete urediti ili izbrisati u postavkama Androida &gt; Roditeljski nadzor.
   <string name="top_intro_region_title">Regija koju odaberete utječe na način na koji vaš telefon prikazuje vrijeme, datume, temperaturu i više</string>
   <string name="top_level_accessibility_purpose">Središnje mjesto na kojem korisnici mogu otkriti i konfigurirati značajke pristupačnosti, uključujući čitače zaslona, ​​prilagodbe prikaza, kontrole za interakciju i poboljšanja zvuka radi lakšeg korištenja uređaja.</string>
   <string name="top_level_accounts_and_backup_purpose">Omogućuje korisnicima upravljanje računima povezanim s uređajem te kontrolu nad time hoće li se podaci aplikacija automatski sinkronizirati.</string>
-  <string name="top_level_accounts_purpose">Omogućuje korisnicima odabir i upravljanje željenom uslugom za pohranu podataka za prijavu i pružanje prijedloga za automatsko popunjavanje, kao što su upravitelji lozinki i pružatelji usluga za pristupne ključeve (passkeys).</string>
+  <string name="top_level_accounts_purpose">Omogućuje korisnicima odabir i upravljanje željenom uslugom za pohranu podataka za prijavu i pružanje prijedloga za automatsko popunjavanje, kao što su upravitelji zaporki i pružatelji usluga za pristupne ključeve (passkeys).</string>
   <string name="top_level_apps_purpose">Središnje mjesto za upravljanje aplikacijama koje korisnicima omogućuje pregled nedavno otvorenih aplikacija, postavljanje zadanih aplikacija, upravljanje postavkama pomoćnika, praćenje vremena provedenog pred zaslonom i pristup posebnim dopuštenjima za aplikacije.</string>
   <string name="top_level_connected_devices_purpose">Omogućuje korisnicima upravljanje i konfiguriranje veza s drugim uređajima, uključujući Bluetooth uparivanje, USB postavke i razne protokole povezivanja kao što su NFC i Android Auto.</string>
   <string name="top_level_emergency_purpose">Omogućuje korisnicima upravljanje sigurnosnim i hitnim postavkama, uključujući medicinske podatke, kontakte za hitne slučajeve, aktivaciju SOS poziva i razna upozorenja za hitne situacije.</string>
