@@ -42,9 +42,8 @@
   <string name="account_change">Promijenite račune</string>
   <string name="account_child_dialog_neg_text">Izlaz</string>
   <string name="account_child_dialog_pos_text">Skrbnik se slaže</string>
-  <string name="account_child_dialog_text">"Ako ste mlađi od 14 godina, obavijestite svog skrbnika da mora pročitati i prihvatiti \"Kingsoft izjava o zaštiti osobnih podataka maloljetnika\". Također morate tražiti njihov pristanak i smjernice prije korištenja naših usluga ili slanja bilo kakvih osobnih podataka.
-Kako biste u potpunosti razumjeli vaša prava kao korisnika kao i načine na koje obrađujemo vaše podatke, pročitajte \"Kingsoft izjava o zaštiti osobnih podataka maloljetnika\"."</string>
-  <string name="account_child_dialog_title">"Izjava o zaštiti osobnih podataka maloljetnika"</string>
+  <string name="account_child_dialog_text">"Ako imate manje od 14 godina, obavijestite roditelje da moraju pročitati i prihvatiti \"%1$s\". Također morate dobiti njihov pristanak za korištenje usluga ove aplikacije i dati potrebne podatke programeru.
+Kako biste u potpunosti razumjeli svoja prava kao korisnika, kao i metode kojima Kingsoft obrađuje vaše podatke, pročitajte \"%1$s\"."</string>  
   <string name="account_child_save_statement">"Kingsoft izjava o zaštiti osobnih podataka maloljetnika"</string>
   <string name="account_duplicate_dlg_message_fmt">To korisničko ime već upotrebljavate za račun \"%s\".</string>
   <string name="account_duplicate_dlg_title">Dvostruki račun</string>
@@ -53,7 +52,7 @@ Kako biste u potpunosti razumjeli vaša prava kao korisnika kao i načine na koj
   <string name="account_options_actionbar_title">Postavke računa</string>
   <string name="account_permission_child_statement">"Izjava o zaštiti osobnih podataka maloljetnika"</string>
   <string name="account_permission_dialog_cancel_text">Povuci</string>
-  <string name="account_permission_dialog_text">"Ako nastavite, povući ćete svoju suglasnost na Licencni ugovor za krajnjeg korisnika, Pravila o privatnosti i Izjavu o zaštiti osobnih podataka maloljetnika. Nakon toga nećete moći koristiti WPS Mail, a svi podaci generirani na ovom uređaju bit će izbrisani."</string>
+  <string name="account_permission_dialog_text">Ako nastavite, povući ćete svoju suglasnost na uvjete %1$s, %2$s i %3$s. Nakon toga nećete moći koristiti ovu aplikaciju i svi podaci aplikacije generirani na ovom uređaju bit će izbrisani.</string>
   <string name="account_permission_dialog_title">Povlačenje suglasnosti</string>
   <string name="account_permission_private_policy">Pravila o privatnosti</string>
   <string name="account_permission_user_privacy">Licencni ugovor za krajnjeg korisnika</string>
@@ -79,7 +78,7 @@ Kako biste u potpunosti razumjeli vaša prava kao korisnika kao i načine na koj
   <string name="account_settings_notify_label">Obavijesti putem e-pošte</string>
   <string name="account_settings_only_notify_inbox">Obavijesti samo o inboxu</string>
   <string name="account_settings_op_title">Upravljajte e-poštom</string>
-  <string name="account_settings_param">Postavke raćuna settings</string>
+  <string name="account_settings_param">Postavke računa</string>
   <string name="account_settings_preference_att_save_path">Zadana lokacija za privitke</string>
   <string name="account_settings_preference_head_icon">Fotografije profila</string>
   <string name="account_settings_preference_head_icon_summary">"Popis e-pošte prikazuje avatar pošiljatelja"</string>

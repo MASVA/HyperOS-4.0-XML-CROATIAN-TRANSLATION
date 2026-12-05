@@ -809,6 +809,8 @@ za prikaz widgeta."</string>
   <string name="pa_picker_search_popular_title">Popularno</string>
   <string name="pa_picker_search_recommendation_title">Preporučeno</string>
   <string name="pa_picker_search_result_empty">"Nisam mogao pronaći rezultate"</string>
+  <string name="pa_picker_search_result_empty_summary">Pokušajte pretražiti nešto drugo</string>
+  <string name="pa_picker_search_result_empty_title">Nisu pronađeni rezultati</string>
   <string name="pa_picker_search_result_type_application">Aplikacije</string>
   <string name="pa_picker_search_result_type_recommend">Preporučeno</string>
   <string name="pa_picker_search_result_type_suit">Skupovi widgeta</string>

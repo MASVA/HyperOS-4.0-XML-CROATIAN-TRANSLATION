@@ -81,7 +81,7 @@
   <string name="abc_toolbar_collapse_description">Sažmi</string>
   <string name="about_ad_service_instructions">O uslugama oglasa i privatnosti</string>
   <string name="about_ad_service_instructions_for_global">O uslugama oglašavanja i privatnosti u aplikacijama sistema</string>
-  <string name="about_phone_device_name_warning">Naziv vašeg uređaja vidljiv je aplikacijama koje ste instalirali. Mogu ga vidjeti i druge osobe kada se povežete s Bluetooth uređajima ili Wi-Fi mrežom ili kada postavite Wi-Fi žarišnu točku.</string>
+  <string name="about_phone_device_name_warning">Naziv vašeg uređaja vidljiv je aplikacijama koje ste instalirali. Mogu ga vidjeti i druge osobe kada se povežete s Bluetooth uređajima ili Wi-Fi mrežom ili kada postavite Wi-Fi hotspot.</string>
   <string name="about_phone_enter_xiaomi_net">Saznajte više</string>
   <string name="about_settings">O uređaju</string>
   <string name="about_settings_summary">Prikaži pravne informacije, status, verziju softvera</string>
@@ -3893,7 +3893,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="change_security_lock">Probaj ostale načine otključavanja</string>
   <string name="change_storage">Promijeni pohranu</string>
   <string name="change_theme_reboot">Promjena teme zahtijeva ponovno pokretanje.</string>
-  <string name="change_wifi_state_app_detail_summary">Dopustite toj aplikaciji da uključuje ili isključuje Wi-Fi, traži Wi-Fi mreže i povezuje se s njima, dodaje ili uklanja mreže te pokreće lokalnu žarišnu točku.</string>
+  <string name="change_wifi_state_app_detail_summary">Dopustite toj aplikaciji da uključuje ili isključuje Wi-Fi, traži Wi-Fi mreže i povezuje se s njima, dodaje ili uklanja mreže te pokreće lokalnu hotspot.</string>
   <string name="change_wifi_state_app_detail_switch">Dopusti aplikaciji upravljanje Wi-Fi-jem</string>
   <string name="change_wifi_state_title">Upravljanje Wi-Fi-jem</string>
   <string name="channel_group_notifications_off_desc">Android na vaš zahtjev blokira prikazivanje te grupe obavijesti na ovom uređaju</string>
@@ -9171,12 +9171,12 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="low_light_mode_preconditions">Uređaj mora podržavati način rada pri slabom osvjetljenju za čuvar zaslona.</string>
   <string name="low_light_mode_purpose">Način rada pri slabom osvjetljenju smanjuje svjetlinu zaslona i filtrira plavo svjetlo kako bi se smanjilo naprezanje očiju u okruženjima s malo svjetla.</string>
   <string name="low_storage_summary">Preostalo je malo slobodne pohrane. Iskorišteno je %1$s, a slobodno %2$s.</string>
-  <string name="lyra_account_ap_summary">Dopustite obližnjim tabletima i računalima prijavljenima na vaš Xiaomi račun da uključe pristupnu točku na ovom uređaju i povežu se s njim</string>
-  <string name="lyra_account_ap_summary_v2">"Dopustite obližnjim tabletima i računalima prijavljenima na vaš Xiaomi račun da koriste mobilne podatke ovog uređaja i uključite pristupnu točku na ovom uređaju i povežite se s njim"</string>
-  <string name="lyra_account_ap_title">Mrežna pomoć</string>
+  <string name="lyra_account_ap_summary">Dopustite obližnjim tabletima i računalima prijavljenima na vaš Xiaomi račun da uključe hotspot na ovom uređaju i povežu se s njim</string>
+  <string name="lyra_account_ap_summary_v2">Telefoni, tableti i računala u blizini prijavljeni s istim računom mogu izravno koristiti mrežu ovog uređaja.</string>
   <string name="lyra_account_ap_title_v2">Dijeljena povezanost</string>
-  <string name="lyra_auto_connect_summary">"Automatski uključi žarišnu točku i poveži s njom obližnje uređaje prijavljene na svoj Xiaomi račun ako nisu povezani s mrežom"</string>
-  <string name="lyra_auto_connect_summary_v2">"Automatski uključi žarišnu točku i poveži s njom obližnje uređaje koji su prijavljeni na tvoj Xiaomi račun ako nisu spojeni na mrežu i dopusti im korištenje mobilnih podataka ovog uređaja"</string>
+  <string name="lyra_auto_connect_summary">"Automatski uključi hotspot i poveži s njom obližnje uređaje prijavljene na svoj Xiaomi račun ako nisu povezani s mrežom"</string>
+  <string name="lyra_auto_connect_summary_v2">Telefoni, tableti i računala u blizini prijavljeni s istim računom automatski će koristiti mrežu ovog uređaja kada nemaju pristup internetu.</string>  
+  <string name="lyra_account_ap_title">Mrežna pomoć</string>
   <string name="lyra_auto_connect_title">Automatski uključi hotspot</string>
   <string name="lyra_auto_connect_title_v2">Dijeli automatski</string>
   <string name="m3_loading_indicator_content_description">Učitavanje</string>
@@ -10787,7 +10787,7 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="network_protection_2g_off_alert_dialog_title">Želite li isključiti zaštitu 2G mreže?</string>
   <string name="network_protection_2g_on_notification_summary">Trenutačna mreža za SIM mobilnog operatera %s zahtijeva da se uključi zaštita 2G mreže. I dalje možete odabrati da onemogućite zaštitu 2G mreže na vlastitu odgovornost.</string>
   <string name="network_protection_2g_on_notification_title">Zaštita 2G mreže je uključena</string>
-  <string name="network_provider_and_internet_screen_purpose">"Omogućuje korisnicima upravljanje mrežnim i internetskim vezama uređaja, uključujući mobilne podatke, zrakoplovni način rada, pristupnu točku, potrošnju podataka te napredne postavke poput VPN-a i DNS-a."</string>
+  <string name="network_provider_and_internet_screen_purpose">"Omogućuje korisnicima upravljanje mrežnim i internetskim vezama uređaja, uključujući mobilne podatke, zrakoplovni način rada, hotspot, potrošnju podataka te napredne postavke poput VPN-a i DNS-a."</string>
   <string name="network_query_error">Nije pronađena nijedna mreža. Pokušajte ponovo.</string>
   <string name="network_recommended">" (preporučeno)"</string>
   <string name="network_reset_not_available">Vraćanje mreže na zadano nije dostupno za ovog korisnika</string>
@@ -16181,7 +16181,7 @@ PIN možete urediti ili izbrisati u postavkama Androida &gt; Roditeljski nadzor.
   <string name="tether_use_wifi6_summary">Neki uređaji možda neće biti kompatibilan sa standardom 802.11ax. Isključite ovu značajku ako imate problema.</string>
   <string name="tether_use_wifi6_title">Podržava standard šeste generacije</string>
   <string name="tethering_footer_info">Pomoću hotspota i modemskog povezivanja drugi se uređaji mogu povezati s internetom putem podatkovne veze vašeg mobilnog uređaja.</string>
-  <string name="tethering_footer_info_sta_ap_concurrency">Pomoću hotspota i modemskog povezivanja drugi se uređaji mogu povezati s internetom vašim Wi-Fijem ili podatkovnom vezom vašeg mobilnog uređaja. Žarišnu točku mogu izraditi i aplikacije radi dijeljenja sadržaja s uređajima u blizini.</string>
+  <string name="tethering_footer_info_sta_ap_concurrency">Pomoću hotspota i modemskog povezivanja drugi se uređaji mogu povezati s internetom vašim Wi-Fijem ili podatkovnom vezom vašeg mobilnog uređaja. Hotspot mogu izraditi i aplikacije radi dijeljenja sadržaja s uređajima u blizini.</string>
   <string name="tethering_hardware_offload">Dijeljenje hardverskog ubrzanja</string>
   <string name="tethering_hardware_offload_summary">Upotreba hardverskog ubrzanja za modemsko povezivanje ako je dostupno</string>
   <string name="tethering_help_button_text">Pomoć</string>
@@ -16401,7 +16401,7 @@ PIN možete urediti ili izbrisati u postavkama Androida &gt; Roditeljski nadzor.
   <string name="to_switch_networks_disconnect_ethernet">Da biste se prebacili na drugu mrežu, odspojite ethernet</string>
   <string name="toast_16k_update_failed_text">Nije uspjelo ažuriranje jezgre na jezgru kompatibilnu sa stranicama od 16 KB.</string>
   <string name="toast_allows_restricted_settings_successfully">Ograničene postavke dopuštene su za aplikaciju %s</string>
-  <string name="toast_ap_works_wifi_display_disable">Isključite pristupnu točku prije emitiranja</string>
+  <string name="toast_ap_works_wifi_display_disable">Isključite hotspot prije emitiranja</string>
   <string name="toast_apply_font_fail">"Nije moguće postaviti font"</string>
   <string name="toast_bluetooth_disable">"Ne mogu uključiti Bluetooth. Čini se da je Bluetooth modul ponovno instaliran ili je pristup Bluetoothu ograničen."</string>
   <string name="toast_disconnect_earphone">Odspojite slušalice i pokušajte ponovo</string>
@@ -18333,7 +18333,7 @@ Kad aplikaciju otvorite pomoću widgeta, trebat ćete potvrditi svoj identitet. 
   <string name="wifi_hotspot_on_local_only_subtext">Aplikacija dijeli sadržaj. Da biste dijelili internetsku vezu, isključite hotspot, a zatim je ponovo uključite</string>
   <string name="wifi_hotspot_password_title">Zaporka Hotspot-a</string>
   <string name="wifi_hotspot_security_footer">Postavke sigurnosti mogu se promijeniti ako promijenite frekvenciju hotspota</string>
-  <string name="wifi_hotspot_security_purpose">Omogućuje korisnicima odabir razine sigurnosti za njihovu osobnu pristupnu točku (hotspot).</string>
+  <string name="wifi_hotspot_security_purpose">Omogućuje korisnicima odabir razine sigurnosti za njihovu osobnu hotspot (hotspot).</string>
   <string name="wifi_hotspot_security_summary_unavailable">Nije dostupno uz 6 GHz</string>
   <string name="wifi_hotspot_speed_2g">2,4 GHz</string>
   <string name="wifi_hotspot_speed_2g_5g">2,4 i 5 GHz</string>
@@ -18348,7 +18348,7 @@ Kad aplikaciju otvorite pomoću widgeta, trebat ćete potvrditi svoj identitet. 
   <string name="wifi_hotspot_speed_category">Preferirana frekvencija</string>
   <string name="wifi_hotspot_speed_footer">Ako vaša preferirana frekvencija nije dostupna, vaš hotspot može upotrebljavati neku drugu. Postavke sigurnosti hotspota mogu se promijeniti ako promijenite frekvenciju.</string>
   <string name="wifi_hotspot_speed_intro">Odaberite frekvenciju za svoj hotspot. Frekvencija utječe na brzinu veze i na to koje vrste uređaja mogu pronaći vaš hotspot.</string>
-  <string name="wifi_hotspot_speed_purpose">Omogućuje korisnicima odabir željene frekvencije i brzine veze za njihovu osobnu pristupnu točku (hotspot).</string>
+  <string name="wifi_hotspot_speed_purpose">Omogućuje korisnicima odabir željene frekvencije i brzine veze za njihovu osobnu hotspot (hotspot).</string>
   <string name="wifi_hotspot_speed_summary_2g">2,4 GHz/kompatibilno s većinom uređaja</string>
   <string name="wifi_hotspot_speed_summary_2g_and_5g">2,4 i 5 GHz/kompatibilno s većinom uređaja</string>
   <string name="wifi_hotspot_speed_summary_2g_and_6g">2,4 i 6 GHz / Kompatibilno s većinom uređaja</string>
@@ -18582,7 +18582,7 @@ Kad aplikaciju otvorite pomoću widgeta, trebat ćete potvrditi svoj identitet. 
   <string name="wifi_security_wpa2">WPA2-Personal</string>
   <string name="wifi_security_wpa_wpa2">WPA/WPA2-Personal</string>
   <string name="wifi_select_network">Odaberite Wi-Fi mrežu</string>
-  <string name="wifi_set_priority_settings_summary">Kliknite za postavljanje prioriteta za svaku pristupnu točku</string>
+  <string name="wifi_set_priority_settings_summary">Kliknite za postavljanje prioriteta za svaku hotspot</string>
   <string name="wifi_set_priority_settings_title">Postavke AP prioriteta</string>
   <string name="wifi_setting_category">Dostupne Wi-Fi mreže</string>
   <string name="wifi_setting_connect_type_error">Došlo je do problema s postavljanjem vrste povezivanja.</string>

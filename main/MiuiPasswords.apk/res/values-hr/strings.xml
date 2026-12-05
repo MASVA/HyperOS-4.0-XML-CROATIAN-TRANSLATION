@@ -165,6 +165,7 @@
   <string name="error_not_acceptable">Sinkronizacija je onemogućena.</string>
   <string name="error_title">"Sinkronizacija nije uspjela"</string>
   <string name="error_unauthorized">Sinkronizacija je onemogućena zbog previše pokušaja prijave.</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
   <string name="expand_button_title">Napredno</string>
   <string name="exposed_dropdown_menu_content_description">Prikaži padajući izbornik</string>
   <string name="hide_password_talkback">Sakrij zaporku</string>

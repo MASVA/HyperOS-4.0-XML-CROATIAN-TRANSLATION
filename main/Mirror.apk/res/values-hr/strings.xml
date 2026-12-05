@@ -43,13 +43,13 @@
   <string name="accessibility_tab_state_description_unselect">Nije odabrano</string>
   <string name="accessibility_tab_statedesc_unselect">Nije odabrano</string>
   <string name="account_market_name">%2$s (%1$s)</string>
+  <string name="connect_fail_local_hotspot">Ovaj uređaj već ima omogućeni hotspot. Molimo vas da se povežete %s s hotspotom ovog uređaja ili onemogućite hotspot i pokušajte ponovno.</string>
+  <string name="connect_fail_peer_hotspot">%s ima omogućeni hotspot. Molimo vas da se povežete s ovom hotspotom ili onemogućite hotspot i pokušajte ponovno.</string>
   <string name="actionbar_button_up_description">Natrag</string>
-  <string name="afternoon">Popodne</string>
-  <string name="am">prijep.</string>
   <string name="app_has_uninstall">Ova aplikacija je deinstalirana</string>
   <string name="app_no_storage_permission">Prvo dopustite %1$s pristup pohrani u Postavkama &gt; Aplikacije &gt; %2$s &gt; dopuštenja</string>
   <string name="app_not_support_subscreen">Nije moguće povećati ovaj prozor</string>
-  <string name="app_opened_in_new_window">Ovu aplikaciju otvorio u novom prozoru</string>
+  <string name="app_opened_in_new_window">Ova aplikacija otvorena u novom prozoru</string>
   <string name="bottomsheet_action_collapse">Sažmite donju tablicu</string>
   <string name="bottomsheet_action_expand">Proširite donju tablicu</string>
   <string name="bottomsheet_action_expand_halfway">Proširi donju polovicu</string>
@@ -319,7 +319,9 @@ Možete pokrenuti novu sesiju na računalu."</string>
   <string name="mac_key_cmd">Pritisnite i držite za dodjeljivanje tipke Command. Dvaput dodirnite za zaključavanje ove tipke.</string>
   <string name="mac_key_ctrl">Pritisnite i držite za dodjeljivanje tipke Control. Dvaput dodirnite za zaključavanje ove tipke.</string>
   <string name="mac_key_shift">Pritisnite i držite za dodjeljivanje tipke Shift. Dvaput dodirnite za zaključavanje ove tipke.</string>
-  <string name="mac_show_dock">Pokaži Dok</string>
+  <string name="mirror_busy_local_hotspot">Uređaj je zauzet. Onemogućite hotspot i pokušajte ponovno.</string>
+  <string name="mirror_busy_peer_hotspot">Uređaj je zauzet. Onemogućite hotspot na drugom uređaju i pokušajte ponovno.</string>
+  <string name="mac_show_dock">Prikaži dock</string>
   <string name="mac_show_menu_bar">Prikaži traku izbornika</string>
   <string name="mac_sink_loading_timeout_tips">"Provjerite jesu li vaše računalo i tablet unutar dometa veze i imaju li uključen Wi-Fi.
 Za nastavak ponovno odaberite uređaj na računalu."</string>

@@ -75,6 +75,10 @@
         <item>Međusobno povezivanje/Kamera za više uređaja</item>
         <item>Kamera za više uređaja</item>
      </string-array>
+	 <string-array name="settings_search_unlock_device">
+        <item>Otključavanje na više uređaja</item>
+        <item>Interakcija Xiaomi uređaja/Otključavanje na više uređaja</item>
+        <item>Otključavanje na više uređaja</item>    </string-array>
      <string-array name="settings_search_upay">
         <item>Plaćanja na više uređaja</item>
         <item>Međusobno povezivanje/Plaćanja na više uređaja</item>

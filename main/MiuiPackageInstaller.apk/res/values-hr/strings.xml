@@ -1267,7 +1267,8 @@ dolaze"</string>
   <string name="size_suffix">%1$s%2$s</string>
   <string name="size_tera_byte">TB</string>
   <string name="start_install">Instaliraj</string>
-  <string name="string_cloned_app_label">%1$s Clone</string>
+  <string name="store_guide_popup_jump_fail">Nije moguće otvoriti trgovinu aplikacija</string>
+  <string name="string_cloned_app_label">Klon aplikacije %1$s</string>
   <string name="sunday">Nedjelja</string>
   <string name="sunday_short">Ned</string>
   <string name="sunday_shortest">N</string>

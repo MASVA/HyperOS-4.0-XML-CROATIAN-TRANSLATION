@@ -866,8 +866,13 @@ Provjerite koristite li povezani Xiaomi račun kao svoj MIUI račun."</string>
   <string name="miuix_sbl_tracking_progress_labe_release_to_refresh">Otpusti za osvježiti</string>
   <string name="miuix_sbl_tracking_progress_labe_up_nodata">"To je sve za sada"</string>
   <string name="miuix_sbl_tracking_progress_labe_up_none">"To je sve za sada"</string>
+  <string name="other_device_link">Promjena uređaja za provjeru</string>
   <string name="miuix_sbl_tracking_progress_labe_up_refresh">Samo trenutak…</string>
   <string name="miuix_sbl_tracking_progress_labe_up_refresh_fail">"Ne mogu učitati stavke"</string>
+  <string name="other_lockscreen_verify_sub_title">Unesite zaporku za zaključani zaslon za ovaj uređaj</string>
+  <string name="other_lockscreen_verify_sub_title_pattern">Nacrtajte uzorak za zaključani zaslon za ovaj uređaj</string>
+  <string name="other_lockscreen_verify_title">Potvrdite zaporku za zaključani zaslon %s</string>
+  <string name="other_lockscreen_verify_title_pattern">Potvrdite uzorak za zaključani zaslon %s</string>
   <string name="miuix_show_password">Prikaži zaporku</string>
   <string name="miuix_stretchablewidget_collapsed">Sažeto</string>
   <string name="miuix_stretchablewidget_expanded">Prošireno</string>
@@ -1070,6 +1075,7 @@ Podaci o lokaciji možda se neće prijaviti kada je mrežna veza loša."</string
   <string name="reading_status_failure">"Ne mogu učitati status."</string>
   <string name="recommend_service_cloudservice_description">Sinkronizirajte podatke aplikacije sustava, postavke Sig. kopije, izgled Poč. zaslona i još mnogo toga</string>
   <string name="recommend_service_sharelocation_description">Pronađite, zaključajte i izbrišite podatke na uređajima koji nedostaju i podijelite lokaciju s prijateljima i obitelji</string>
+  <string name="resend_code_link">Ponovno pošalji</string>
   <string name="recommend_service_title">Preporučene usluge</string>
   <string name="request_manual_notification_permission_labels">Kako biste bili sigurni da ćete primati važne obavijesti, dopustite ovoj aplikaciji da šalje obavijesti u Postavkama.</string>
   <string name="request_manual_various_permissions_labels_exclude_notification_permission">Kako biste bili sigurni da se važni podaci (%1$s) mogu sinkronizirati s cloudom, dodijelite ovoj aplikaciji sljedeća dopuštenja u postavkama: %2$s.</string>
@@ -1322,6 +1328,7 @@ Podaci o lokaciji možda se neće prijaviti kada je mrežna veza loša."</string
   <string name="today">Danas</string>
   <string name="tomorrow">Sutra</string>
   <string name="trying_to_connect_to_network">Povezivanje na mrežu…</string>
+  <string name="use_other_verify_method">Više metoda provjere</string>
   <string name="tuesday">Utorak</string>
   <string name="tuesday_short">Uto</string>
   <string name="tuesday_shortest">U</string>
@@ -1355,6 +1362,7 @@ Podaci o lokaciji možda se neće prijaviti kada je mrežna veza loša."</string
   <string name="verify_code_dialog_title_default">Kôd za provjeru uređaja</string>
   <string name="verify_code_error_textView">Neispravan pristupni ključ. Pokušajte ponovno.</string>
   <string name="verify_code_error_view">Netočan kod. Pokušajte ponovno.</string>
+  <string name="verify_code_no_receivable_device">Nema dostupnog uređaja za primanje koda. Molimo koristite drugu metodu provjere.</string>
   <string name="verify_code_send_desc_1">Unesite kontrolni kod poslan na %1$s za nastavak</string>
   <string name="verify_code_send_desc_2">Unesite verifikacijski kod poslan na %1$s i %2$s za nastavak</string>
   <string name="verify_code_send_desc_3">Unesite verifikacijski kod poslan na %1$s, %2$s i %3$s za nastavak</string>
@@ -1377,6 +1385,8 @@ Podaci o lokaciji možda se neće prijaviti kada je mrežna veza loša."</string
   <string name="verify_dialog_message">Pošaljite novi kontrolni kod ili odaberite drugu metodu oporavka</string>
   <string name="verify_dialog_negative_btn">Odustani</string>
   <string name="verify_dialog_open_lockscreen">"Uključili ste naprednu zaštitu podataka na drugom uređaju. Postavite zaključavanje zaslona na ovom uređaju kako biste mogli pristupiti svojim podacima pohranjenim u Xiaomi Cloudu."</string>
+  <string name="verify_dialog_point_device_code">Primljen je verifikacijski kod na drugom uređaju</string>
+  <string name="verify_dialog_point_device_lock_password">Zaporka za zaključani zaslon drugog uređaja</string>
   <string name="verify_dialog_point">"Nemojte ni s kim dijeliti ovaj kontrolni kod"</string>
   <string name="verify_dialog_point_choose_method">Odaberite drugu metodu potvrde</string>
   <string name="verify_dialog_point_device_password">"Unesite zaključavanje zaslona drugog uređaja"</string>
