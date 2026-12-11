@@ -756,19 +756,18 @@ Prije upotrebe Xiaomi Share-a morate odobriti sljedeća dopuštenja i omogućiti
   <string name="tap_share_wifi_password_title">Dijeli zaporku za Wi-Fi</string>
   <string name="tap_share_wifi_password_title_china">Dijeli zaporku za Wi-Fi</string>
   <string name="tap_share_with_car_condition_describe_os4">"%1$d. Instalirajte i postavite službenu NFC oznaku u svom vozilu Xiaomi Auto slijedeći upute.
-  %2$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 4.0.1 ili noviju verziju. Također možete potražiti „Dodirni za dijeljenje” (Touch to share) u postavkama kako biste provjerili podržava li vaš telefon tu značajku.
+  %2$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 3.0 ili noviju verziju. Također možete potražiti „Dodirni za dijeljenje” (Touch to share) u postavkama kako biste provjerili podržava li vaš telefon tu značajku.
   %4$d. Provjerite jesu li zasloni telefona i vozila uključeni i otključani, a zatim uključite NFC, Bluetooth, Wi-Fi i značajku „Dodirni za dijeljenje”."</string>
   <string name="tap_share_with_car_condition_describe_os4_china">"%1$d. Instalirajte i postavite službenu NFC oznaku u svom vozilu Xiaomi Auto slijedeći upute.
-  %2$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 4.0.1 ili noviju verziju. Također možete potražiti „Dodirni za dijeljenje” (Touch to share) u postavkama kako biste provjerili podržava li vaš telefon tu značajku.
+  %2$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 3.0 ili noviju verziju. Također možete potražiti „Dodirni za dijeljenje” (Touch to share) u postavkama kako biste provjerili podržava li vaš telefon tu značajku.
   %4$d. Provjerite jesu li zasloni telefona i vozila uključeni i otključani, a zatim uključite NFC, Bluetooth, WLAN i značajku „Dodirni za dijeljenje”."</string>
-  <string name="tap_share_with_other_android_phone_condition_describe_os4">"%1$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 4.0.1 ili noviju verziju.
+  <string name="tap_share_with_other_android_phone_condition_describe_os4">"%1$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 4.0 ili noviju verziju.
   %2$d. Ažurirajte svoje telefone marki OPPO, vivo i Honor na najnoviju verziju. Provjerite postavke svog telefona kako biste pronašli NFC područje.
   %4$d. Provjerite jesu li oba uređaja otključana te jesu li na njima uključeni NFC, Bluetooth, Wi-Fi i značajka „Dodirni za dijeljenje”."</string>
-  <string name="tap_share_with_other_android_phone_condition_describe_os4_china">"%1$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 4.0.1 ili noviju verziju.
+  <string name="tap_share_with_other_android_phone_condition_describe_os4_china">"%1$d. Ažurirajte svoj Xiaomi telefon na Xiaomi HyperOS 4.0 ili noviju verziju.
   %2$d. Ažurirajte svoje telefone marki OPPO, vivo i Honor na najnoviju verziju. Provjerite postavke svog telefona kako biste pronašli NFC područje.
   %4$d. Provjerite jesu li oba uređaja otključana te jesu li na njima uključeni NFC, Bluetooth, WLAN i značajka „Dodirni za dijeljenje”."</string>
   <string name="tapshare_receive_describe_wifi">Povezivanje s \"%1$s\"</string>
-  <string name="the_anniversary_of_lifting_martial_law">Godišnjica Ukidanja Vojne Vlasti</string>
   <string name="throwing_print">Ispis</string>
   <string name="throwing_screen">Emitiraj</string>
   <string name="thursday">Četvrtak</string>

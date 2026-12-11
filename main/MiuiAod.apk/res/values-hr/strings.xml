@@ -929,6 +929,7 @@ mm"</string>
   <string name="smart_style">Pametno</string>
   <string name="smart_style_summary">Kada netko gleda u zaslon</string>
   <string name="smart_style_summary_inner">Kada netko gleda u unutarnji zaslon</string>
+  <string name="smart_style_summary_limit">Na %1$d sek. kada netko pogleda u zaslon</string>
   <string name="smart_style_summary_outer">Kada netko gleda u vanjski zaslon</string>
   <string name="somatosensory_temperature_format">Osjećaj je kao %s°</string>
   <string name="standard_clock_panel">Standardno</string>

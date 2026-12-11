@@ -398,6 +398,7 @@ Pošaljite ovaj kod našem tehničaru."</string>
   <string name="local_invite_prompt_enable_describe">Traženje uređaja u blizini. Uključite Bluetooth na oba uređaja.</string>
   <string name="local_invite_prompt_enable_title">Pozovite uređaje u blizini</string>
   <string name="login_3rd_app_with_system_account">Prijavite se u %s</string>
+  <string name="login_by_passkey">Prijava putem pristupnog ključa</string>
   <string name="login_check_find_device">Dobivanje informacija o sigurnosti uređaja…</string>
   <string name="login_check_find_device_failed_title">"Ne mogu provjeriti informacije o sigurnosti uređaja"</string>
   <string name="login_find_device_bind">Ovaj uređaj je povezan s postojećim ID Xiaomi računa (%s).</string>
@@ -408,6 +409,7 @@ Pošaljite ovaj kod našem tehničaru."</string>
   <string name="login_or_register_by_other_way">Koristite drugu metodu</string>
   <string name="login_with_other">Više opcija</string>
   <string name="logout_account">Odjava</string>
+  <string name="logout_accout_find_device_confirm">Značajka „Pronađi uređaj” je uključena. Potvrdite zaporku za odjavu.</string>
   <string name="logout_failed">"Ne mogu se odjaviti"</string>
   <string name="material_clock_toggle_content_description">Odaberite prijepodne ili poslijepodne</string>
   <string name="material_hour_24h_suffix">%1$s sati</string>
@@ -570,6 +572,10 @@ Pošaljite ovaj kod našem tehničaru."</string>
   <string name="mtrl_picker_toggle_to_text_input_mode">Prebacite se na način unosa teksta</string>
   <string name="mtrl_picker_toggle_to_year_selection">Dodirnite za prelazak na odabir godine</string>
   <string name="mtrl_timepicker_confirm">U redu</string>
+  <string name="mover_error_auth_failed">"Prijava nije uspjela"</string>
+  <string name="mover_error_network">"Nije se moguće povezati s mrežom"</string>
+  <string name="mover_error_server">Došlo je do pogreške</string>
+  <string name="mover_error_timeout">Vaša mreža je nestabilna</string>
   <string name="multi_user_not_show_sync_activity_message_1">"Izgleda da koristite svoj Prvi prostor Xiaomi računa."</string>
   <string name="multi_user_not_show_sync_activity_message_2">"U tom će slučaju svi podaci biti sinkronizirani s vašim Drugim prostorom. Da biste to izbjegli, nemojte uključivati sinkronizaciju s cloudom."</string>
   <string name="multi_user_not_show_sync_activity_title">"Ne uključuj sinkronizaciju s cloudom"</string>
@@ -644,6 +650,24 @@ Pošaljite ovaj kod našem tehničaru."</string>
   <string name="optional_permissions">Neobavezna dopuštenja</string>
   <string name="page_load_failed">"Ne mogu otvoriti stranicu"</string>
   <string name="pasport_register_dialog_message">Želite li sada kreirati Xiaomi račun putem svog telefonskog broja %s?</string>
+  <string name="passkey_already_exist">Ključ za pristup već postoji na ovom uređaju</string>
+  <string name="passkey_create">Izradi ključ za pristup</string>
+  <string name="passkey_create_privacy_notice">Za potvrdu vašeg identiteta potrebni su podaci o otiscima prstiju, licu i zaključavanju zaslona. Ako imate pitanja o tome kako obrađujemo vaše osobne podatke, možete nas kontaktirati na &lt;a href=https://privacy.mi.com/support>https://privacy.mi.com/support&lt;/a>.</string>
+  <string name="passkey_create_success">Uspješno izrađeno</string>
+  <string name="passkey_delete">Izbriši</string>
+  <string name="passkey_delete_confirm_message">"Ovaj ključ za pristup više nećete moći koristiti za prijavu na svoj Xiaomi račun. Ključevi za pristup spremljeni u upraviteljima lozinki moraju se izbrisati ručno."</string>
+  <string name="passkey_delete_confirm_title">Izbrisati ključ za pristup?</string>
+  <string name="passkey_delete_success">Uspješno izbrisano</string>
+  <string name="passkey_detail_create_device">Izrađeno na uređaju</string>
+  <string name="passkey_detail_create_time">Datum izrade</string>
+  <string name="passkey_detail_last_use_time">Zadnji put korišteno</string>
+  <string name="passkey_detail_name">Naziv</string>
+  <string name="passkey_detail_provider">Lokacija pohrane</string>
+  <string name="passkey_empty_desc_create">Izradite ključ za pristup za svoj Xiaomi račun</string>
+  <string name="passkey_empty_desc_use">Na svoj Xiaomi račun možete se prijaviti pomoću:</string>
+  <string name="passkey_empty_feature_fingerprint">Otiska prsta</string>
+  <string name="passkey_empty_feature_screen_lock">Zaključavanja zaslona</string>
+  <string name="passkey_management">Ključ za pristup</string>
   <string name="passport_Resend">Pošalji ponovno</string>
   <string name="passport_access_denied">Pristup odbijen</string>
   <string name="passport_account_crop_user_avatar">Obreži fotografiju</string>
@@ -993,15 +1017,16 @@ Pošaljite ovaj kod našem tehničaru."</string>
   <string name="passport_trust_device">Dodaj ovaj uređaj provjerenim uređajima</string>
   <string name="passport_trying_read_verify_code_sms">Dobivanje koda za provjeru…</string>
   <string name="passport_two_factor_auth">Autentikacija u dva faktora</string>
-  <string name="passport_two_factor_auth_dialog_desc">"Ako uključite dvofaktorsku autentifikaciju, bit ćete odjavljeni sa svog Xiaomi računa na drugim uređajima i svim web-stranicama. Uključiti sada?"</string>
+  <string name="passport_two_factor_auth_desc"><Data>Dovršite provjeru u dva koraka kada se prijavljujete na novom uređaju ili na web-stranicama. &lt;a href= >Saznajte više&lt;/a></Data></string>
+  <string name="passport_two_factor_auth_dialog_desc">"Ako uključite provjeru u dva koraka, bit ćete odjavljeni sa svog Xiaomi računa na drugim uređajima i svim web-stranicama. Uključiti sada?"</string>
   <string name="passport_two_factor_auth_dialog_negative_btn">Odustani</string>
   <string name="passport_two_factor_auth_dialog_positive_btn">Uključi</string>
   <string name="passport_two_factor_auth_dialog_title">Odjava na drugim uređajima</string>
-  <string name="passport_two_factor_auth_hint">&lt;Data&gt;Svaki put kada se prijavite na svoj Xiaomi račun, dovršite dva kruga autentifikacije. &lt;a href= &gt;Saznajte više&lt;/a&gt;&lt;/Data&gt;</string>
+  <string name="passport_two_factor_auth_hint"><Data>Svaki put kada se prijavite na svoj Xiaomi račun, dovršite provjeru u dva koraka. &lt;a href= >Saznajte više&lt;/a></Data></string>
   <string name="passport_two_factor_auth_login_locate_dialog_comment">"*Prikazanu lokaciju određuje mreža i nije točna. Ako ste vi podnijeli ovaj zahtjev za prijavu, dodirnite \"Dopusti\" za prikaz kontrolnog koda."</string>
-  <string name="passport_two_factor_auth_login_locate_dialog_message">Netko pokušava prijaviti se na vaš Xiaomi račun (%1$s) na %3$s u blizini %2$s. Dopustiti?</string>
-  <string name="passport_two_factor_auth_login_locate_dialog_message_outside_mainland_china">Netko se prijavljuje na vaš Xiaomi račun (%1$s) na %2$s izvan Kine. Dopustiti?</string>
-  <string name="passport_two_factor_auth_login_locate_dialog_message_without_location">Netko pokušava prijaviti se na vaš Xiaomi račun (%1$s) na %2$s. Dopustiti?</string>
+  <string name="passport_two_factor_auth_login_locate_dialog_message">Netko pokušava prijaviti se na vaš Xiaomi račun (%1$s) na %3$s u blizini %2$s. Želite li dopustiti?</string>
+  <string name="passport_two_factor_auth_login_locate_dialog_message_outside_mainland_china">Netko se prijavljuje na vaš Xiaomi račun (%1$s) putem uređaja %2$s izvan kontinentalne Kine. Želite li dopustiti?</string>
+  <string name="passport_two_factor_auth_login_locate_dialog_message_without_location">Netko pokušava prijaviti se na vaš Xiaomi račun (%1$s) na %2$s. Želite li dopustiti?</string>
   <string name="passport_two_factor_auth_login_locate_dialog_negative_btn">Odbij</string>
   <string name="passport_two_factor_auth_login_locate_dialog_positive_btn">Dopusti</string>
   <string name="passport_two_factor_auth_login_locate_dialog_title">Zahtjev za prijavu na Xiaomi račun</string>
@@ -1011,13 +1036,14 @@ Pošaljite ovaj kod našem tehničaru."</string>
   <string name="passport_two_factor_change_password_dialog_negative_btn">Odustani</string>
   <string name="passport_two_factor_change_password_dialog_positive_btn">Promijeni</string>
   <string name="passport_two_factor_change_password_dialog_title">Promijeni zaporku</string>
-  <string name="passport_two_factor_set_password_hint">Postavite zaporku računa kako biste mogli koristiti dvofaktorsku autentifikaciju</string>
-  <string name="passport_two_factor_set_phone_dialog_desc">Postavite zaporku računa kako biste mogli uključiti dvofaktorsku autentifikaciju.</string>
-  <string name="passport_two_factor_set_phone_dialog_hint">Dodajte telefonski broj kako biste mogli koristiti dvofaktorsku autentifikaciju</string>
+  <string name="passport_two_factor_set_password_hint">Postavite zaporku računa kako biste mogli koristiti provjeru u dva koraka</string>
+  <string name="passport_two_factor_set_phone_dialog_desc">Postavite zaporku računa kako biste mogli uključiti provjeru u dva koraka.</string>
+  <string name="passport_two_factor_set_phone_dialog_hint">Dodajte telefonski broj kako biste mogli koristiti provjeru u dva koraka</string>
   <string name="passport_two_factor_set_phone_dialog_negative_btn">Odustani</string>
   <string name="passport_two_factor_set_phone_dialog_positive_btn">Postavi</string>
   <string name="passport_two_factor_set_phone_dialog_title">Postavi zaporku računa</string>
-  <string name="passport_two_factor_set_phone_hint">Dodajte telefonski broj kako biste mogli koristiti dvofaktorsku autentifikaciju</string>
+  <string name="passport_two_factor_set_phone_hint">Dodajte telefonski broj kako biste mogli koristiti provjeru u dva koraka</string>
+  <string name="passport_two_factor_trusted_devices">Ovo je pouzdan uređaj koji može primati kodove za potvrdu Xiaomi računa</string>
   <string name="passport_tz_invalid">Otkriven siurnosni rizik. Ovaj je uređaj rootan ili flashan. Pokušajte druge načine prijave.</string>
   <string name="passport_unknown_error">Nepoznata pogreška</string>
   <string name="passport_unknown_host_network_error">Provjerite mrežne postavke i pokušajte ponovno</string>
@@ -1194,6 +1220,7 @@ Skenirajte donji kod pomoću Xiaomi aplikacije."</string>
   <string name="sns_access_token_expired_warning">Isteklo je vrijeme je prijave u račun. Prijavite se opet za ponovno povezivanje s ovim računom.</string>
   <string name="state_data_error">"Ne mogu dobiti podatke"</string>
   <string name="state_loading">Samo trenutak…</string>
+  <string name="store_account_not_support_toast">"Ova radnja nije podržana na demo uređajima"</string>
   <string name="sunday">Nedjelja</string>
   <string name="sunday_short">Ned</string>
   <string name="sunday_shortest">N</string>

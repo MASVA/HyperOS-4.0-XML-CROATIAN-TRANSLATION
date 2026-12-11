@@ -413,11 +413,19 @@ Novčići su nepovratni."</item>
         <item quantity="few">Odaberite maks. %d slika</item>
         <item quantity="one">Odaberite maks. %d sliku</item>
      </plurals>
+	 <plurals name="rear_ai_companion_build_limit_message">
+        <item quantity="other">Svaki put možete generirati do %1$d znakova.</item>
+        <item quantity="one">Svaki put možete generirati do %1$d znak.</item>
+    </plurals>
      <plurals name="rear_ai_companion_generate_too_frequent_toast">
         <item quantity="other">Previše pokušaja. Pokušajte ponovno za %1$d min.</item>
         <item quantity="few">Previše pokušaja. Pokušajte ponovno za %1$d min.</item>
         <item quantity="one">Previše pokušaja. Pokušajte ponovno za %1$d minutu.</item>
      </plurals>
+	 <plurals name="rear_ai_companion_monthly_free_quota">
+        <item quantity="other">Ovog mjeseca možete besplatno generirati %1$d puta</item>
+        <item quantity="one">Ovog mjeseca možete besplatno generirati %1$d put</item>
+    </plurals>
 	   <plurals name="rear_screen_ai_app_added_count">
         <item quantity="other">%d aplikacija</item>
         <item quantity="few">%d aplikacija</item>
@@ -432,6 +440,10 @@ Novčići su nepovratni."</item>
         <item quantity="other">Još uvijek možete generirati %d puta</item>
         <item quantity="one">Još uvijek možete generirati %d put</item>
      </plurals>
+	 <plurals name="rear_screen_free_usage_remaining_first_sale">
+        <item quantity="other">Još uvijek možete besplatno generirati %3$d puta do %1$d/%2$d</item>
+        <item quantity="one">Još uvijek možete besplatno generirati %3$d put do %1$d/%2$d</item>
+    </plurals>
      <plurals name="rear_screen_generate_cost_super_ai_credits">
         <item quantity="other">Koštati će %d Xiaomi Hyper XiaoAi bodova.</item>
         <item quantity="few">Koštati će %d Xiaomi Hyper XiaoAi bodova.</item>

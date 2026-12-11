@@ -982,7 +982,7 @@ Provjerite koristite li povezani Xiaomi račun kao svoj MIUI račun."</string>
   <string name="picker_list_empty">Ovdje nema kontakata</string>
   <string name="picker_search_empty">"Ne mogu pronaći kontakte"</string>
   <string name="picker_search_hint">Traži</string>
-  <string name="pm">poslijep.</string>
+  <string name="picker_title_none_selected">Odaberite telefonski broj</string>
   <string name="power_off_locate_summary">"Podatke o lokaciji prijavite dugim pritiskom tipke Power.
 Podaci o lokaciji možda se neće prijaviti kada je mrežna veza loša."</string>
   <string name="power_off_locate_title">Prijavi lokaciju prije isključivanja</string>
@@ -1188,6 +1188,7 @@ Podaci o lokaciji možda se neće prijaviti kada je mrežna veza loša."</string
   <string name="share_sdk_resend_invitation_times_exceed">Previše odlaznih pozivnica. Pokušajte ponovo za 24 sata.</string>
   <string name="share_sdk_search_hint">Broj telefona/ID Xiaomi računa</string>
   <string name="share_sdk_search_online">Traži online %1$s</string>
+  <string name="share_sdk_search_online_title">Pretraži na internetu</string>
   <string name="share_sdk_share_entrance_title">Dodajte članove</string>
   <string name="share_sdk_suggest_member_pref_summary">Algoritam preporuke pruža Xiaomi Cloud</string>
   <string name="share_sdk_suggest_member_title">Preporučene osobe</string>

@@ -503,6 +503,8 @@ zatim povucite za pomicanje"</string>
   <string name="gesture_hint_swipe_up">Povucite gore</string>
   <string name="gesture_hint_trigger">Prepoznavanje geste…</string>
   <string name="gesture_settings_title">Prečaci pokreta</string>
+  <string name="gesture_shortcut_ai_memory_intro_1">O Xiaomi Hyper XiaoAi memoriji</string>
+  <string name="gesture_shortcut_ai_memory_intro_2"><Data>Prepoznajte sadržaj na zaslonu i zapamtite važne informacije uz funkciju memorije Xiaomi Hyper XiaoAi. &lt;font color=%1$s>&lt;a href=%2$s>Saznajte više&lt;/a>&lt;/font></Data></string>
   <string name="gesture_shortcut_camera_mr_accidental_trigger_note">Kako bi se spriječila slučajna pokretanja, Džepni način rada automatski će se uključiti tijekom igranja ili kada je uređaj u vašem džepu</string>
   <string name="gesture_shortcut_camera_mr_angle">Kut rotacije</string>
   <string name="gesture_shortcut_camera_mr_angle_medium">Srednji (zadano)</string>

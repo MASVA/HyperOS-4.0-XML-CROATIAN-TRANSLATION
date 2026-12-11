@@ -1413,9 +1413,9 @@ Aplikacije za koje je ta postavka isključena upotrebljavat će standardnu opcij
   <string name="appfunc_desc_additional_settings">Napredne postavke za prilagodbu sustava</string>
   <string name="appfunc_desc_additional_settings_accessibility">Pružanje pomoćnih značajki za pristupačnost</string>
   <string name="appfunc_desc_additional_settings_accessibility_general_accessibility_accessibility_menu_shortcut">Postavite prečac za pokretanje izbornika pristupačnosti</string>
-  <string name="appfunc_desc_additional_settings_accessibility_general_accessibility_button">Lebdeći gumb za brzo aktiviranje pristupačnosti</string>
+  <string name="appfunc_desc_additional_settings_accessibility_general_accessibility_button">Prilagodite plutajuću tipku za pristupačnost, uključujući njegov položaj, veličinu, ponašanje pri stapanju i prozirnost.</string>
   <string name="appfunc_desc_additional_settings_accessibility_general_accessibility_button_use_button_or_gesture">Vrsta prečaca koja se koristi za otvaranje izbornika pristupačnosti.</string>
-  <string name="appfunc_desc_additional_settings_accessibility_general_accessibility_downloaded_apps">Upravljajte instaliranim aplikacijama za pristupačnost trećih strana</string>
+  <string name="appfunc_desc_additional_settings_accessibility_general_accessibility_downloaded_apps">Upravljajte instaliranim aplikacijama za pristupačnost trećih strana. Pokreće se putem stavki „preuzete aplikacije” ili „preuzete aplikacije za pristupačnost”.</string>
   <string name="appfunc_desc_additional_settings_accessibility_general_accessibility_menu">Brzi pristup lebdećem izborniku pristupačnosti</string>
   <string name="appfunc_desc_additional_settings_accessibility_hearing">Pružanje pomoći pri sluhu za gluhe korisnike</string>
   <string name="appfunc_desc_additional_settings_accessibility_hearing_caption_preferences">Prilagodite stil prikaza titlova</string>
@@ -4196,6 +4196,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="color_led_summary">"Ne radi u načinu DND"</string>
   <string name="color_led_title">LED svjtlo</string>
   <string name="color_magenta">Grimizna</string>
+  <string name="color_mixed">Mješavina</string>
   <string name="color_mixed_light">Mješovita boja %d</string>
   <string name="color_mode_all_apps">Sve aplikacije</string>
   <string name="color_mode_option_automatic">Prilagodljivo</string>
@@ -6212,6 +6213,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="evening">Popodne</string>
   <string name="every_day">Svakodnevno</string>
   <string name="ex_func_find_device">Sigurnost - Pronađite uređaj</string>
+  <string name="ex_func_light_app_title">Kartice aplikacija za stražnji zaslon</string>
   <string name="exceeded_times_hotspot_name_modification_notification">"Danas više nije moguće uređivati"</string>
   <string name="exceptional_case">Iznimke</string>
   <string name="exchange_account">Promijeni račun</string>
@@ -6367,7 +6369,7 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="face_data_suggesstion_first">Otključavanje lica manje je sigurno od PIN-a, zaporke ili uzorka. Vaš će uređaj možda biti otključan vašom fotografijom, kao i osobama ili predmetima sličnog izgleda.</string>
   <string name="face_data_suggesstion_first_cn">Da biste mogli koristiti otključavanje licem, moramo prikupiti podatke o vašem licu koji će zatim biti pohranjeni lokalno na ovom uređaju. Da biste ih izbrisali, potražite Otključavanje licem u postavkama, a zatim odaberite Otključavanje licem &gt; Podaci o licu.</string>
   <string name="face_data_suggesstion_first_cn_highlight">Otključavanje licem manje je sigurno od PIN-a, zaporke, uzorka ili otiska prsta. Vaš uređaj može biti otključan vašom fotografijom, kao i ljudima ili predmetima sličnog izgleda.</string>
-  <string name="face_data_suggesstion_second">"Uvjerite se da su svi dijelovi lica jasno vidljivi. Ne nosite nikakav pribor koji bi mogao prekriti vaše lice. Neka vam lice bude ravnomjerno osvijetljeno i izbjegavajte izravno svjetlo."</string>
+  <string name="face_data_suggesstion_second">Pobrinite se da vam je cijelo lice jasno vidljivo i ničime prekriveno. Lice također treba biti dobro osvijetljeno.</string>
   <string name="face_enroll_when_slt_on_toast">Nije moguće dodavanje lica kada se koristi Tiantong Satellite komunikacija</string>
   <string name="face_enrolling_center_head">Postavite lice u unutarnji okvir</string>
   <string name="face_enrolling_close_to_continue">Zatvorite zaslon i nastavite s postavljanjem otključavanja licem</string>
@@ -7135,6 +7137,8 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="gesture_c">Uzorak C</string>
   <string name="gesture_double_power_tap_camera_purpose">Postavlja prečac dvostrukim pritiskom za otvaranje aplikacije Kamera</string>
   <string name="gesture_double_power_tap_wallet_purpose">Postavlja prečac dvostrukim pritiskom za otvaranje aplikacije Novčanik</string>
+  <string name="gesture_double_tap_desktop_sleep_summary">Radi samo kada je početni zaslon postavljen na „Klasični” ili „S ladicom za aplikacije”</string>
+  <string name="gesture_double_tap_desktop_sleep_title">Dvaput dodirnite prazan prostor na početnom zaslonu za isključivanje zaslona</string>
   <string name="gesture_double_tap_power_actions_purpose">Omogućuje korisniku konfiguriranje radnje koja se izvodi kada se gumb za uključivanje/isključivanje pritisne dvaput, kao što je pokretanje kamere ili otvaranje novčanika</string>
   <string name="gesture_double_tap_power_input_summary_purpose">Omogućuje korisniku otvaranje aplikacije kada brzo dvaput pritisne gumb za uključivanje/isključivanje. Dostupne opcije su Kamera ili Novčanik</string>
   <string name="gesture_double_tap_screen_purpose">"Omogućuje gestu za provjeru vremena uređaja, obavijesti i drugih informacija, dvostrukim dodirom zaslona uređaja."</string>
@@ -7207,8 +7211,8 @@ Radi vlastite sigurnosti, kôd nemojte nigdje unositi."</string>
   <string name="gesture_title_switch_apps">Promjena aplikacija</string>
   <string name="gesture_to_split_screen">Geste</string>
   <string name="gesture_w">Uzorak W</string>
-  <string name="gesture_wakeup_summary">Možete dvaput dodirnuti za isključivanje zaslona kada se primijeni zadana ili klasična tema</string>
-  <string name="gesture_wakeup_summary_2">Možete dvaput dodirnuti da biste isključili zaslon samo kada koristite temu \"Klasik\"</string>
+  <string name="gesture_wakeup_summary">Primjenjuje se samo pri korištenju teme „Zadana” ili „Limitless”</string>
+  <string name="gesture_wakeup_summary_2">Primjenjuje se samo pri korištenju teme „Zadana”</string>
   <string name="gesture_wakeup_title">Dvaput dodirnite za buđenje ili isključivanje zaslona</string>
   <string name="gesture_z">Uzorak Z</string>
   <string name="giga_hertz">GHz</string>
@@ -8484,12 +8488,12 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="ldp_forbidden_actions_item2">• Onemogući izvanmrežnu lokaciju</string>
   <string name="ldp_forbidden_actions_item3">• Onemogući "Pošalji posljednju lokaciju"</string>
   <string name="ldp_forbidden_actions_title">Ove će se radnje blokirati</string>
-  <string name="ldp_function_home_introduction_des">Ako izgubite uređaj i netko ima vaš zaključani zaslon, podatke o licu ili upareni Bluetooth uređaj, ova značajka može spriječiti te osobe da naprave zlonamjerne promjene na vašem uređaju. &lt;a href=app://learn_more&gt;Saznajte više&lt;/a&gt;</string>
+  <string name="ldp_function_home_introduction_des">Ako izgubite uređaj, a netko drugi raspolaže vašim sredstvom za otključavanje zaslona, ​​podacima o licu ili uparenim Bluetooth uređajem, ova značajka može pomoći spriječiti tu osobu u unošenju zlonamjernih promjena na vaš uređaj. &lt;a href=app://learn_more>Saznajte više&lt;/a></string>
   <string name="ldp_function_home_suggestion_title">Preporučene značajke</string>
   <string name="ldp_guide_account_protection_desc">Osjetljive radnje Xiaomi računa prvo zahtijevaju provjeru otiska prsta na ovom uređaju.</string>
   <string name="ldp_guide_account_protection_title">Dodajte dodatnu zaštitu svom Xiaomi računu</string>
   <string name="ldp_guide_action">Sljedeće</string>
-  <string name="ldp_guide_desc">Ako izgubite uređaj i netko ima vaš zaključani zaslon, podatke o licu ili upareni Bluetooth uređaj, ova značajka može spriječiti zlonamjerne promjene na vašem uređaju.</string>
+  <string name="ldp_guide_desc">Ako izgubite uređaj, a netko drugi raspolaže vašim sredstvom za otključavanje zaslona, ​​podacima o licu ili uparenim Bluetooth uređajem, ova značajka može pomoći spriječiti tu osobu u unošenju zlonamjernih promjena na vaš uređaj.</string>
   <string name="ldp_guide_identity_verification_desc">Promjene sigurnosnih postavki i pristup određenim osjetljivim značajkama zahtijevaju provjeru otiska prsta, tako da ih samo vi možete koristiti.</string>
   <string name="ldp_guide_identity_verification_title">Osigurajte da su osjetljive radnje doista tvoj</string>
   <string name="ldp_how_to_protect_desc">"Zaštita od izgubljenog uređaja dodaje dodatni sloj sigurnosti. Ako je vaš uređaj otključan slabijom sigurnosnom metodom, sustav će zahtijevati drugačiju metodu provjere za osjetljive radnje. To dodaje dodatnu provjeru identiteta bez nepotrebnog ponavljanja.
@@ -8777,7 +8781,7 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="lock_screen_auto_pin_confirm_summary">Automatski otključajte ako unesete ispravan PIN od šest ili više znamenki. To je malo nesigurniji način od dodira na Enter za potvrdu.</string>
   <string name="lock_screen_auto_pin_confirm_title">Automatska potvrda otključavanja</string>
   <string name="lock_screen_cells_title">Zaključaj raspored Poč. zaslona</string>
-  <string name="lock_screen_display_category_name">Zaklj. zaslon</string>
+  <string name="lock_screen_display_category_name">Prilagodi Zaklj. zaslon</string>
   <string name="lock_screen_fingerprint_style">Opcije zaključanog zaslona</string>
   <string name="lock_screen_intro_skip_dialog_text">Značajke za zaštitu uređaja neće se uključiti. Nećete moći spriječiti druge da upotrebljavaju ovaj telefon u slučaju gubitka ili krađe.</string>
   <string name="lock_screen_intro_skip_dialog_text_frp">Značajke za zaštitu uređaja neće se uključiti. Nećete moći spriječiti druge da upotrebljavaju ovaj telefon u slučaju gubitka, krađe ili vraćanja na zadano.</string>
@@ -8862,7 +8866,8 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="lock_screen_secure_after_timeout_summary">Potrebna zaporka za %1$s</string>
   <string name="lock_screen_secure_after_timeout_title">Potrebna zaporka</string>
   <string name="lock_screen_settings_title">Zaklj. zaslon</string>
-  <string name="lock_screen_shortcuts_subtitle">Efektivno samo kada se koristi tema \"Classic\" ili \"Limitless\"</string>
+  <string name="lock_screen_shortcuts_subtitle">Primjenjuje se samo pri korištenju teme „Zadana” ili „Limitless”</string>
+  <string name="lock_screen_shortcuts_subtitle_2">Primjenjuje se samo pri korištenju teme „Zadana”</string>
   <string name="lock_screen_shortcuts_title">Prilagodi prečace</string>
   <string name="lock_screen_signature_summary">Ova će poruka biti prikazana na Zaklj. zaslonu</string>
   <string name="lock_screen_signature_title">Informacije o vlasniku na Zaklj. zaslonu</string>
@@ -9172,10 +9177,10 @@ Važno: pozivanje putem satelita nije dostupno. Međutim, hitni pozivi i dalje s
   <string name="low_light_mode_purpose">Način rada pri slabom osvjetljenju smanjuje svjetlinu zaslona i filtrira plavo svjetlo kako bi se smanjilo naprezanje očiju u okruženjima s malo svjetla.</string>
   <string name="low_storage_summary">Preostalo je malo slobodne pohrane. Iskorišteno je %1$s, a slobodno %2$s.</string>
   <string name="lyra_account_ap_summary">Dopustite obližnjim tabletima i računalima prijavljenima na vaš Xiaomi račun da uključe hotspot na ovom uređaju i povežu se s njim</string>
-  <string name="lyra_account_ap_summary_v2">Telefoni, tableti i računala u blizini prijavljeni s istim računom mogu izravno koristiti mrežu ovog uređaja.</string>
+  <string name="lyra_account_ap_summary_v2">"Obližnji telefoni, tableti i računala prijavljeni na isti račun mogu izravno koristiti mrežu ovog uređaja"</string>
   <string name="lyra_account_ap_title_v2">Dijeljena povezanost</string>
   <string name="lyra_auto_connect_summary">"Automatski uključi hotspot i poveži s njom obližnje uređaje prijavljene na svoj Xiaomi račun ako nisu povezani s mrežom"</string>
-  <string name="lyra_auto_connect_summary_v2">Telefoni, tableti i računala u blizini prijavljeni s istim računom automatski će koristiti mrežu ovog uređaja kada nemaju pristup internetu.</string>  
+  <string name="lyra_auto_connect_summary_v2">"Obližnji telefoni, tableti i računala prijavljeni na isti račun automatski će koristiti mrežu ovog uređaja kada internetska veza nije dostupna"</string>
   <string name="lyra_account_ap_title">Mrežna pomoć</string>
   <string name="lyra_auto_connect_title">Automatski uključi hotspot</string>
   <string name="lyra_auto_connect_title_v2">Dijeli automatski</string>
@@ -11710,8 +11715,8 @@ Postavke &gt; Sigurnost i hitni slučajevi &gt; Bežična upozorenja u hitnim sl
   <string name="peak_refresh_rate_summary">Automatski povećava brzinu osvježavanja sa 60 na %1$s Hz za neki sadržaj. Povećava potrošnju baterije.</string>
   <string name="peak_refresh_rate_title">Glatki prikaz</string>
   <string name="peek_notification_icon_title">Prikaži ikone za dolazne obavijesti</string>
-  <string name="peep_protection_v2_banner_summary">Isprobajte značajke prikaza privatnosti ekskluzivne za ovaj model</string>
-  <string name="peep_protection_v2_main_tile_label">Pametni prikaz privatnosti</string>
+  <string name="peep_protection_v2_banner_summary">Isprobajte značajke zaštite privatnosti ekskluzivne za ovaj model</string>
+  <string name="peep_protection_v2_main_tile_label">Xiaomi zaslon za zaštitu privatnosti</string>
   <string name="performance_category">Performanse</string>
   <string name="perm_camera">Kamera</string>
   <string name="perm_location">Lokacija</string>
@@ -12945,9 +12950,9 @@ Nećete izgubiti nikakve podatke aplikacije."</string>
   <string name="resetting_second_space_passwd">Poništavanje zaporke Drugog prostora</string>
   <string name="resident_timezone_summary">Drugi sat</string>
   <string name="resolution_fhd">FHD+</string>
-  <string name="resolution_fhd_summary" formatted="false">%d×%d (štedi bateriju)</string>
-  <string name="resolution_qhd">WQHD+</string>
-  <string name="resolution_qhd_summary" formatted="false">%d×%d (dodaje jasnoću)</string>
+  <string name="resolution_fhd_summary">%1$d × %2$d (štedi bateriju)</string>
+  <string name="resolution_qhd">2K WQHD+</string>
+  <string name="resolution_qhd_summary">%1$d × %2$d (dodaje jasnoću)</string>
   <string name="resolution_sub_title">Sustav može zatvoriti aplikacije koje rade u pozadini tijekom promjene rezolucije</string>
   <string name="resolver_settings_label">Sortiraj</string>
   <string name="resource_ringtone_volume_mute">Ton zvona je isključen</string>
@@ -13233,7 +13238,7 @@ Nećete izgubiti nikakve podatke aplikacije."</string>
   <string name="saturday_short">Sub</string>
   <string name="saturday_shortest">Sub</string>
   <string name="save">Spremi</string>
-  <string name="save_battery_mode">Štedite bateriju uz WQHD+</string>
+  <string name="save_battery_mode">2K pametna ušteda energije</string>
   <string name="save_battery_mode_summary">Automatski promijeni rezoluciju radi uštede energije</string>
   <string name="save_device_name_progress_message">Spremanje…</string>
   <string name="saved_network">Spremio %1$s</string>
@@ -15535,7 +15540,7 @@ Kako biste izbjegli gubitak podataka, razmislite o izradi sigurnosne kopije."</s
   <string name="structure_add_facerecoginition_text">Dodajte 3D lice</string>
   <string name="structure_face_data_delete_fail">"Ne mogu izbrisati 3D lice. Pokušajte ponovo."</string>
   <string name="structure_face_data_input_down">Spustite glavu</string>
-  <string name="structure_face_data_input_error_away_screen">Odmaknite telefon malo dalje od vašeg lica</string>
+  <string name="structure_face_data_input_error_away_screen">Pomaknite telefon malo dalje od lica</string>
   <string name="structure_face_data_input_error_expose_features">"Ne mogu vidjeti neke dijelove lica"</string>
   <string name="structure_face_data_input_error_keep_inface">Držite lice unutar okvira</string>
   <string name="structure_face_data_input_error_overly_light">Pozadinsko osvjetljenje je sada prejako</string>
@@ -17849,7 +17854,7 @@ Napomena: to predstavlja sigurnosni rizik, stoga povežite samo pouzdane uređaj
   <string name="wake_screen_suggestion_title"></string>
   <string name="wake_suppression_summary">Vaš će uređaj bolje reagirati na slučajni dodir, ali također će reagirati na većinu kontrola gestama blizu rubova</string>
   <string name="wake_suppression_title">Manje područje</string>
-  <string name="wakeup_and_sleep_settings_category_name">Postavke Zaklj. zaslona</string>
+  <string name="wakeup_and_sleep_settings_category_name">Probudite ili isključite zaslon</string>
   <string name="wakeup_for_keyguard_notification_title">Uključi Zaklj. zaslon kod obavijesti</string>
   <string name="wallet_header_title">Novčanik &amp; plaćanja</string>
   <string name="wallet_reset">Svoje Mi Pay bankovne kartice, prijevozne kartice i kartice s ključem možete ukloniti samo u Mi Wallet-u. Otvoriti Mi Wallet sada?</string>

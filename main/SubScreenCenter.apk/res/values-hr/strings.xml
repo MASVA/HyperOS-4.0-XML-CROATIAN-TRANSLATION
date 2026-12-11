@@ -185,6 +185,7 @@
   <string name="ms_guide_tip_wallpaper">Pritisnite i držite za uređivanje, prijeđite prstom lijevo ili desno za promjenu pozadine, dodirnite za potvrdu.</string>
   <string name="ms_guide_title">Korisnički vodič</string>
   <string name="ms_guide_title_new">Vodič za stražnji zaslon</string>
+  <string name="ms_live_update">Ažuriranja uživo</string>
   <string name="ms_mi_car_cancel">Odustani</string>
   <string name="ms_mi_car_confirm">Nastavi</string>
   <string name="ms_mi_car_prompt">Pažnja</string>
@@ -202,6 +203,14 @@
   <string name="ms_travel_assistant">Putnički asistent</string>
   <string name="ms_travel_assistant_off">Isključeno</string>
   <string name="ms_travel_assistant_on">Uključeno</string> 
+  <string name="my_app_action_back">Natrag</string>
+  <string name="my_app_action_cancel">Odbaci promjene</string>
+  <string name="my_app_action_done">Spremi promjene</string>
+  <string name="my_app_action_edit">Uredi „Kartice moje aplikacije”</string>
+  <string name="my_app_delete_desc">Izbriši „%s”</string>
+  <string name="my_app_delete_toast">„Nije moguće izbrisati sve stavke”</string>
+  <string name="my_app_drag_desc">Promijeni položaj stavke „%s”</string>
+  <string name="my_light_application_title">Kartice moje aplikacije</string>
   <string name="mtrl_checkbox_state_description_checked">Označeno</string>
   <string name="mtrl_checkbox_state_description_indeterminate">Djelomično označeno</string>
   <string name="mtrl_checkbox_state_description_unchecked">Nije označeno</string>
@@ -264,16 +273,21 @@
   <string name="saturday">Subota</string>
   <string name="saturday_short">Sub</string>
   <string name="saturday_shortest">S</string>
+  <string name="send">Pošalji</string>
+  <string name="smooth_again_to_exist">Povucite ponovno za izlaz</string>
   <string name="side_sheet_accessibility_pane_title">Bočni list</string>
   <string name="ss_guide_active_assistant_tip">Povucite prstom od gornjeg ruba za prikaz usluga</string>
   <string name="ss_guide_assistant_switch_tip">Povucite prstom prema gore za prebacivanje</string>
   <string name="ss_guide_click_select_wallpaper_tip">Dodirnite za odabir pozadine</string>
+  <string name="ss_guide_click_to_enter_app_card">Dodirnite za otvaranje kartice aplikacije</string>
   <string name="ss_guide_deactivate_assistant_tip">Povucite prstom od donjeg ruba za izlaz</string>
   <string name="ss_guide_double_click_off_screen_tip">Dvaput dodirnite za isključivanje zaslona</string>
   <string name="ss_guide_camera_tip_edge_swipe_back">Povucite prstom od ruba za povratak</string>
   <string name="ss_guide_camera_tip_swipe_right">Povucite prstom udesno za otvaranje kamere</string>
   <string name="ss_guide_dial_tip_long_press_to_edit_new">Pritisnite i držite za promjenu pozadine</string>
   <string name="ss_guide_mask_button_to_use">Gotovo</string>
+  <string name="ss_guide_slide_from_bottom_to_exist">Povucite s donjeg ruba za izlaz</string>
+  <string name="ss_guide_slide_up_enter_launcher">Povucite prema gore za prikaz kartica aplikacija</string>
   <string name="ss_guide_tip_double_click_to_wake_new">"Dvaput dodirnite za buđenje
 i saznajte više o stražnjem zaslonu"</string>
   <string name="sub_screen_detail_disable_comment">"Za prikaz detalja obavijesti provjerite:
@@ -281,7 +295,7 @@ i saznajte više o stražnjem zaslonu"</string>
 %2$d. \"Prikaži detalje obavijesti nakon provjere podataka o licu\" isključeno je za Otključavanje licem."</string>
   <string name="sub_screen_notification_detail_summary">Detalji obavijesti prikazat će se na stražnjem zaslonu. Pazite na svoju privatnost.</string>
   <string name="sub_screen_notification_detail_title">Prikaži detalje obavijesti</string>
-  <string name="sub_screen_notification_disable_comment">"Da biste primali obavijesti na stražnjem zaslonu, provjerite jesu li obavijesti na zaključanom zaslonu postavljene na \"Ne prikazuj obavijesti na zaključanom zaslonu\""</string>
+  <string name="sub_screen_notification_disable_comment">"Kako biste ponovno primali obavijesti na zaslonu, provjerite jesu li obavijesti na zaključanom zaslonu postavljene na opciju koja nije „Ne prikazuj obavijesti na zaključanom zaslonu”."</string>
   <string name="sub_screen_notification_find_title">Trebate li druge postavke?</string>
   <string name="sub_screen_notification_settings_summary">Uključite da biste primali obavijesti na zaključanom zaslonu na stražnjem zaslonu dok je uređaj zaključan</string>
   <string name="sub_screen_notification_settings_title">Obavijesti na stražnjem zaslonu</string>
@@ -289,10 +303,12 @@ i saznajte više o stražnjem zaslonu"</string>
   <string name="sunday">Nedjelja</string>
   <string name="sunday_short">Ned</string>
   <string name="sunday_shortest">N</string>
+  <string name="talk_back_enter_app_list">Otvoren je popis kartica aplikacija</string>
   <string name="thursday">Četvrtak</string>
   <string name="thursday_short">Čet</string>
   <string name="thursday_shortest">Č</string>
   <string name="time_picker_dialog_title">Postavi vrijeme</string>
+  <string name="toast_unlock_screen_first">Prvo otključajte telefon</string>
   <string name="today">Danas</string>
   <string name="tomorrow">Sutra</string>
   <string name="tuesday">Utorak</string>

@@ -249,6 +249,7 @@
   <string name="ai_wallpaper_no_longer">"Ne prikazuj više"</string>
   <string name="ai_wallpaper_not_conform_to_generation_condition">"Ne mogu izraditi pozadinu za ovu sliku"</string>
   <string name="ai_wallpaper_notification_title">Teme</string>
+  <string name="ai_wallpaper_preview_load_failed_toast">"Učitavanje nije uspjelo. Pokušajte ponovno."</string>
   <string name="ai_wallpaper_retry">Pokušajte ponovno</string>
   <string name="ai_wallpaper_save_to_gallery">Uspješno spremljeno</string>
   <string name="ai_wallpaper_select_generation_type">Vrsta slike</string>
@@ -1063,8 +1064,8 @@ Dodirnite zaslon i odaberite Slažem se za normalnu upotrebu."</string>
   <string name="install_clock">"Još niste instalirali Sat. Preuzeti sada?"</string>
   <string name="install_fail">Instaliranje nije moguće</string>
   <string name="install_failed">"Ne mogu instalirati"</string>
-  <string name="install_fashion_gallery_content">Pozadine za zaključani zaslon nisu instalirane. Želite li to učiniti sada?</string>
-  <string name="install_fashion_gallery_title">Instaliraj zaključane pozadine</string>
+  <string name="install_fashion_gallery_content">Wallpaper Carousel nije instaliran. Želite li to učiniti sada?</string>
+  <string name="install_fashion_gallery_title">Instaliraj Wallpaper Carousel</string>
   <string name="install_gallery_content">"Još niste instalirali Galeriju. Preuzeti sada?"</string>
   <string name="install_gallery_title">Instaliraj Galeriju</string>
   <string name="install_succ">Uspješno instalirano</string>
@@ -2393,7 +2394,7 @@ Pružit ćemo vam više informacija kada se ponovno povežete s internetom."</st
   <string name="read_and_agree_account_privacy"><Data>"Pročitao sam i prihvaćam &lt;font color=\"#37A5FF\">&lt;a href=\"%3$s\">Korisnički ugovor&lt;/a>&lt;/font> i &lt;font color=\"#37A5FF\">&lt;a href=\"%4$s\">Pravila o privatnosti&lt;/a>&lt;/font> računa Xiaomi."</Data></string>
   <string name="rear_ai_app_add">Dodaj</string>
   <string name="rear_ai_app_detail_deleted">Kartica aplikacije izbrisana</string>
-  <string name="rear_ai_app_empty_content">Aplikacije još nisu ovdje</string>
+  <string name="rear_ai_app_empty_content">Još nema aplikacija</string>
   <string name="read_write_file">Pristupite i spremite datoteke na ovom uređaju</string>
   <string name="rear_ai_app_share_alert_content">Pregled obično traje %1$d–%2$d dana. Nakon odobrenja, stavka će biti objavljena u odjeljku Dijeljeno od strane korisnika.</string>
   <string name="rear_ai_app_share_dialog_negative_content">\"%1$s\" bit će uklonjen iz odjeljka Dijeljeno od strane korisnika. Prestati dijeliti?</string>
@@ -2410,8 +2411,10 @@ Pružit ćemo vam više informacija kada se ponovno povežete s internetom."</st
   <string name="rear_ai_app_pic_count_limit_toast">Odaberite do%d fotografije</string>
   <string name="rear_ai_app_pic_limit_alert">Slika je prevelika. Pokušajte ponovno.</string>
   <string name="rear_ai_app_upper_limit_toast">Ne možete dodati više aplikacija. Izbrišite neke i pokušajte ponovno.</string>
-  <string name="rear_ai_companion_ai_watermark">Pokreće ga umjetna inteligencija</string>
+  <string name="rear_ai_companion_ai_watermark">Generarirano sa AI</string>
   <string name="rear_ai_companion_analyzing_image">Analiziranje slike…</string>
+  <string name="rear_ai_companion_build_limit_title">"Nije moguće generirati više"</string>
+  <string name="rear_ai_companion_building_avatar">Generiranje vašeg avatara…</string>
   <string name="rear_ai_companion_building_profile_eta">"Generiranje animacije…
   Preostalo %d minuta"</string>
   <string name="rear_ai_companion_card_generating">Generiranje…</string>
@@ -2423,18 +2426,25 @@ Pružit ćemo vam više informacija kada se ponovno povežete s internetom."</st
   <string name="rear_ai_companion_delete_button">Izbriši</string>
   <string name="rear_ai_companion_delete_confirm_title">Izbrisati ovaj znak?</string>
   <string name="rear_ai_companion_delete_selected_title">Izbrisati odabrane znakove?</string>
+  <string name="rear_ai_companion_delete_success">Uspješno izbrisano</string>
+  <string name="rear_ai_companion_desc_not_allowed_message">Opisi koji uključuju promjene dobi, spola, predmeta u rukama ili pozadine nisu kompatibilni sa stražnjim zaslonom. Ponovno uredite svoje opise.</string>
+  <string name="rear_ai_companion_desc_not_allowed_title">Nije moguće koristiti ovaj opis</string>
   <string name="rear_ai_companion_description_hint">Unesite opise</string>
   <string name="rear_ai_companion_description_invalid_message">Ovaj opis se ne može koristiti za ovaj efekt stražnjeg zaslona. Pokušajte ponovno.</string>
   <string name="rear_ai_companion_description_invalid_retry">Ovaj opis se ne može koristiti.</string>
   <string name="rear_ai_companion_description_invalid_title">Opis ne ispunjava uvjete.</string>
   <string name="rear_ai_companion_description_max_char_toast">Unesite maksimalno %1$d znakova.</string>
+  <string name="rear_ai_companion_description_optional_hint">Ovdje unesite opise</string>
+  <string name="rear_ai_companion_description_title">Opišite svoj avatar</string>
   <string name="rear_ai_companion_description_violation_toast">Opis krši Xiaomi smjernice. Uredite ga i pokušajte ponovno.</string>
   <string name="rear_ai_companion_detail_greeting_tts">Drago mi je što vas napokon vidim. Možete promijeniti moj nadimak, način na koji vas oslovljavam, moju osobnost i moj glas.</string>
   <string name="rear_ai_companion_determine_need_confirm_message">Ova fotografija možda neće dati dobre rezultate. Molimo prenesite jasniju fotografiju koja prikazuje samo jedan objekt.</string>
-  <string name="rear_ai_companion_determine_need_confirm_title">Nastaviti generiranje?</string>
+  <string name="rear_ai_companion_determine_need_confirm_title">Nastaviti generiranje avatara?</string>
   <string name="rear_ai_companion_determine_not_allowed_message">Molimo prenesite jasnu fotografiju koja prikazuje samo jedan objekt, bez prepreka.</string>
   <string name="rear_ai_companion_determine_not_allowed_negative">Zaustavi</string>
-  <string name="rear_ai_companion_determine_not_allowed_positive">Prenesi</string>
+  <string name="rear_ai_companion_determine_not_allowed_positive">Učitaj</string>
+  <string name="rear_ai_companion_eta_avatar">To će trajati %1$d–%2$d minuta</string> 
+  <string name="rear_ai_companion_eta_video">To će trajati %1$d–%2$d minuta</string>
   <string name="rear_ai_companion_determine_not_allowed_title">Ova slika ili opis se ne mogu koristiti.</string>
   <string name="rear_ai_companion_generate_disclaimer">Rezultati se mogu razlikovati od navedenog opisa. Stvarni rezultat će prevladati.</string>
   <string name="rear_ai_companion_generate_exit_confirm">Zaustavi</string>
@@ -2450,6 +2460,8 @@ Pružit ćemo vam više informacija kada se ponovno povežete s internetom."</st
   <string name="rear_ai_companion_generate_violation_toast">Lik nije prošao pregled. Pokušajte ponovno.</string>
   <string name="rear_ai_companion_generated_congratulations">Uspješno generirano</string>
   <string name="rear_ai_companion_generating_dialog_message">Pričekajte da se trenutni završi prije nego što započnete sljedeći zadatak.</string>
+  <string name="rear_ai_companion_generating_video">Generiranje videozapisa pomoću umjetne inteligencije…</string>
+  <string name="rear_ai_companion_image_rejected_message">"Nije moguće prepoznati subjekt na slici. Učitajte jasniju sliku na kojoj se nalazi samo jedan subjekt."</string>
   <string name="rear_ai_companion_multi_violation_toast">Vaši posljednji pokušaji nisu prošli pregled. Uredite opis ili referentnu sliku.</string>
   <string name="rear_ai_companion_notify_fail">Nije uspjelo kreiranje pratitelja. Pokušajte ponovno.</string>
   <string name="rear_ai_companion_notify_generating">Generiranje vašeg lika…</string>
@@ -2469,16 +2481,18 @@ Pružit ćemo vam više informacija kada se ponovno povežete s internetom."</st
   <string name="rear_ai_companion_upload_failed_toast">Prijenos nije uspio. Pokušajte ponovno.</string>
   <string name="rear_ai_companion_upload_image_button">Prenesi sliku</string>
   <string name="rear_ai_companion_upload_image_hint">Odaberi referentnu sliku</string>
+  <string name="rear_ai_companion_upload_tip_title">Napomena</string>
   <string name="rear_ai_companion_video_free_quota_footer">Ovaj mjesec imate 9 besplatnih kredita za generiranje</string>
   <string name="rear_ai_companion_voice_group_title_preset">Dostupne opcije</string>
   <string name="rear_ai_companion_voice_list_empty">Nema dostupnih glasova. Pokušajte ponovno kasnije.</string>
   <string name="rear_ai_companion_voice_preview_tts">Bok, ovo je moj glas. Drago mi je što te vidim.</string>
   <string name="rear_ai_companion_voice_select_title">Odaberi glas</string>
+  <string name="rear_ai_companion_voice_title">Glas</string>
   <string name="rear_dialog_content_remove_animation">\"Ukloni animacije\" je uključeno, što može utjecati na animacije pozadine. Isključite ga u Pristupačnost &gt; Vid &gt; Zaslon.</string>
   <string name="rear_dialog_title_remove_animation">Isključite \"Ukloni animacije\"</string>
   <string name="rear_edit_abandon">Želite li sada odbaciti promjene?</string>
   <string name="rear_screen_add_success">Uspješno dodano</string>
-  <string name="rear_screen_ai_app">Stvori lite aplikacije pomoću AI-ja</string>
+  <string name="rear_screen_ai_app">GenAI aplikacije</string>
   <string name="rear_screen_ai_app_add_image">Dodaj sliku</string>
   <string name="rear_screen_ai_app_added_count">%d aplikacija</string>
   <string name="rear_screen_ai_app_added_list_title">Dodano na stražnji zaslon</string>
@@ -2574,8 +2588,6 @@ Procjena vremena: %1$d–%2$d min"</string>
   <string name="rear_screen_free_usage_limit_title">Ne može se generirati više.</string>
   <string name="rear_screen_free_usage_refresh_tip_first_sale">Možete besplatno generirati %2$d.%1$d.</string>
   <string name="rear_screen_free_usage_refresh_tip_normal_sale">Možete besplatno generirati %d. dan sljedećeg mjeseca.</string>
-  <string name="rear_screen_free_usage_remaining_first_sale">%3$s besplatno do %2$d.%1$d.</string>
-  <string name="rear_screen_free_usage_remaining_normal_sale">%1$s besplatno ovaj mjesec.</string>
   <string name="rear_screen_gaze_detection_summary">Stražnji zaslon ostaje uključen dok gledate u zaslon</string>
   <string name="rear_screen_gaze_detection_title">Zaslon koji usmjerava pažnju</string>
   <string name="rear_screen_generate_no_more_reminder">Ne podsjećaj me više</string>

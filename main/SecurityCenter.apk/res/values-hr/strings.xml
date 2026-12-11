@@ -256,14 +256,14 @@ Možete primiti obavijesti od Xiaomi ugrađenih aplikacija i aplikacija drugih p
   <string name="anti_peeping_face_need_input">Potrebni su podaci o licu</string>
   <string name="anti_peeping_face_need_input_confirm">Postavke</string>
   <string name="anti_peeping_face_need_input_subtitle">Dodajte podatke o svom licu da biste mogli koristiti ovu značajku. Dodati odmah?</string>
-  <string name="anti_peeping_focus_not_enabled">&lt;Data&gt;Istaknuti obavijesti su isključeni. Upozorenja će umjesto toga koristiti vibraciju. &lt;font color=#3482FF&gt;Uključi&lt;/font&gt;&lt;/Data&gt;</string>
-  <string name="anti_peeping_focus_not_enabled_no_fallback">&lt;Data&gt;"Istaknuti prikaz obavijesti je isključen. Upozorenja nisu dostupna. &lt;font color=#3482FF&gt;Uključi&lt;/font&gt;&lt;/Data&gt;</string>
-  <string name="anti_peeping_focus_not_enabled_no_fallback_v2">&lt;Data&gt;"Xiaomi HyperIsland je isključen. Upozorenja nisu dostupna. &lt;font color=#3482FF&gt;Uključi&lt;/font&gt;&lt;/Data&gt;</string>
-  <string name="anti_peeping_focus_not_enabled_v2">&lt;Data&gt;Xiaomi HyperIsland je isključen. Upozorenja će umjesto toga koristiti vibraciju. &lt;font color=#3482FF&gt;Uključi&lt;/font&gt;&lt;/Data&gt;</string>
+  <string name="anti_peeping_focus_not_enabled"><Data>Isticanje obavijesti je isključeno. Obavijesti će umjesto toga koristiti vibraciju.. &lt;font color=#3482FF>Uključi&lt;/font></Data></string>
+  <string name="anti_peeping_focus_not_enabled_no_fallback"><Data>"Isticanje obavijesti je isključeno. Upozorenja nisu dostupna. &lt;font color=#3482FF>Uključi&lt;/font>"</Data></string>
+  <string name="anti_peeping_focus_not_enabled_no_fallback_v2"><Data>"Xiaomi HyperIsland je isključen. Upozorenja nisu dostupna. &lt;font color=#3482FF>Uključi&lt;/font>"</Data></string>
+  <string name="anti_peeping_focus_not_enabled_v2"><Data>Xiaomi HyperIsland je isključen. Obavijesti će umjesto toga koristiti vibraciju.. &lt;font color=#3482FF>Uključi&lt;/font></Data></string>
   <string name="anti_peeping_notification_channel_name">"Otkrij pogled druge osobe"</string>
-  <string name="anti_peeping_notification_got_it">Shvatio</string>
+  <string name="anti_peeping_notification_got_it">Razumijem</string>
   <string name="anti_peeping_notification_protect_content">"Neće me više podsjećati"</string>
-  <string name="anti_peeping_notification_title">Zaštitite svoju privatnost</string>
+  <string name="anti_peeping_notification_title">Upozorenje o privatnosti</string>
   <string name="anti_peeping_privacy_auto_close_des">Ova značajka može malo povećati potrošnju energije i bit će isključena kada je uključena Štednja baterije.</string>
   <string name="anti_peeping_privacy_auto_close_title">Automatski se isključuje kada je uključena Štednja baterije</string>
   <string name="anti_peeping_privacy_statement_des">""Nakon što uključite ovu značajku, ovaj uređaj će koristiti prednju kameru kako bi provjerio je li netko drugi osim Gledate u zaslon kada se odabrane aplikacije prikazuju preko cijelog zaslona. Ako se otkrije, dobit ćete podsjetnik o privatnosti.
@@ -3414,7 +3414,7 @@ Snimite sekvence i koristite ih bilo kada!"</string>
   <string name="gb_perf_launch_cooling_fan_guide_message">Molimo vas da prvo otvorite Postavke &gt; Ventilator za hlađenje i omogućite scenu igranja</string>
   <string name="gb_perf_launch_cooling_fan_guide_title">Obavijest</string>
   <string name="gb_perf_launch_cooling_fan_title">Ventilator za hlađenje</string>
-  <string name="gb_perf_launch_mute_start_desc">Zvuk će se automatski isključiti pri pokretanju igre. Ne radi s plutajućim prozorima ili podijeljenim zaslonom.</string>
+  <string name="gb_perf_launch_mute_start_desc">Zvuk se automatski isključuje pri pokretanju igre; plutajući prozor ili podijeljeni zaslon nisu podržani.</string>
   <string name="gb_perf_launch_mute_start_title">Utišavanje</string>
   <string name="gb_perf_margin_restrain_description">Prilagodite raspon zaštite od dodira kako biste smanjili prianjanje pogrešni dodiri</string>
   <string name="gb_perf_mode_balanced">Uravnoteženi način rada</string>
@@ -4694,7 +4694,7 @@ Opciju \"Autom. prilagođavanje statistike uporabe podataka\" možete isključit
   <string name="net_free_booster_new_user_tip">Nabavite besplatni pojačivač igre i sudjelujte u osvajanju Xiaomi telefona!</string>
   <string name="net_free_booster_new_user_title">Poklon za novog korisnika</string>
   <string name="net_overdue">Sesija je završila</string>
-  <string name="network_assistant_privacy">Da bismo pratili korištenje podataka po aplikacijama, prikupljamo podatke kao što su nazivi paketa, upotreba Wi-Fi-ja i mobilnih podataka, maksimalno/minimalno korištenje podataka te kada su uključeni Wi-Fi i mobilni podaci. Ti se podaci pohranjuju lokalno na vašem uređaju.</string>
+  <string name="network_assistant_privacy"><Data>Putem značajke „Upotreba podataka” možete upravljati potrošnjom mobilnih podataka, korigirati podatke o potrošnji, kupovati podatke te pregledavati rang-liste potrošnje podataka. Ova se aplikacija mora povezati s mrežom i zahtijeva dopuštenje za pristup lokaciji kako bi omogućila usluge poput mobilnih podataka, provjere stanja, upravljanja SIM karticom i kupnje članstava..&lt;br/>Pročitajte i prihvatite &lt;a href=%1$s>Pravila o privatnosti sigurnosti&lt;/a>.</Data></string>
   <string name="network_assistant_privacy_title">Pošaljite podatke o upotrebi aplikacije i mreže i dijagnostičke podatke</string>
   <string name="network_assistant_upgraded_body">Dodirnite za prikaz</string>
   <string name="network_assistant_upgraded_title">Ažurirano</string>
@@ -5511,7 +5511,8 @@ Način otpornosti na hladnoću"</string>
   <string name="peep_protection_v2_category_social">Društvene mreže</string>
   <string name="peep_protection_v2_category_suggest">Preporučeno</string>
   <string name="peep_protection_v2_category_tip_dismiss">Ne, hvala</string>
-  <string name="peep_protection_v2_category_tip_message">Neka vam Xiaomi Hyper XiaoAi pomogne u stvaranju personaliziranih grupa aplikacija. Na primjer, možete dodati Galeriju, Lozinke i Bilješke u grupu za prikaz privatnosti pod nazivom \"Subway\". Također možete reći Xiaomi Hyper XiaoAi kako želite grupirati svoje aplikacije i dodati druga pametna pravila aktivacije.</string>
+  <string name="peep_protection_v2_category_tip_message">Neka vam Xiaomi Hyper XiaoAi pomogne u stvaranju prilagođenih grupa aplikacija. Na primjer, možete dodati Galeriju, Zaporke i Bilješke u grupu za prikaz privatnosti pod nazivom \"Subway\". Također možete reći Xiaomi Hyper XiaoAi kako želite grupirati svoje aplikacije i dodati druga pametna pravila aktivacije.</string>
+  <string name="peep_protection_v2_category_tip_message_v2">Neka vam Xiaomi Hyper XiaoAi pomogne u stvaranju prilagođenih grupa aplikacija. Na primjer, u grupu za zaštitu privatnosti pod nazivom „Posao” možete dodati aplikacije Galerija, Zaporke i Bilješke. Također možete odrediti na koji način želite grupirati aplikacije te dodati druga pravila za pametno aktiviranje.</string>
   <string name="peep_protection_v2_category_tip_prompt">Izradite grupu aplikacija za prikaz privatnosti. Dodajte %1$s u ovu grupu, nazovite je \"Privatno\" i uključite prikaz privatnosti za ove aplikacije.</string>
   <string name="peep_protection_v2_category_tip_title">Izradite vlastitu grupu</string>
   <string name="peep_protection_v2_color_inversion_closed_msg">Ova značajka ne radi s inverzijom boja. Xiaomi Privatnost zaslona je onemogućena.</string>
@@ -5526,7 +5527,7 @@ Način otpornosti na hladnoću"</string>
   <string name="peep_protection_v2_cue_summary">Ova je značajka dostupna samo za ovaj model</string>
   <string name="peep_protection_v2_deep_mode">Poboljšana privatnost</string>
   <string name="peep_protection_v2_deep_mode_desc">Otežajte drugima gledanje u vaš zaslon</string>
-  <string name="peep_protection_v2_enhanced_effect_summary">Smanjite svjetlinu zaslona kako biste drugima otežali vidjeti vaš zaslon</string>
+  <string name="peep_protection_v2_enhanced_effect_summary">Smanjite svjetlinu zaslona kako bi drugima bilo teže vidjeti sadržaj na njemu.</string>
   <string name="peep_protection_v2_enhanced_effect_title">Poboljšana privatnost</string>
   <string name="peep_protection_v2_expert_mode_hint">*Zahtijeva prebacivanje usluge Xiaomi Hyper XiaoAi u Pro način rada</string>
   <string name="peep_protection_v2_face_need_input_hint">Potrebni su podaci o licu</string>
@@ -5626,6 +5627,7 @@ Način otpornosti na hladnoću"</string>
   <string name="peep_protection_v2_peep_island_action_dismiss_v2">Zanemari</string>
   <string name="peep_protection_v2_peep_island_subtitle_v2">"Više neću podsjećati"</string>
   <string name="peep_protection_v2_privacy_statement">"Ova značajka upotrebljava podatke o licu za otkrivanje pogleda. Svi se podaci obrađuju na vašem uređaju i neće se dijeliti."</string>
+  <string name="peep_protection_v2_recommend_skip">Ne sad</string>
   <string name="peep_protection_v2_recommend_title">Preporučene aplikacije</string>
   <string name="peep_protection_v2_search_app">Privatnost zaslona za aplikacije;Prikaži privatnost za aplikacije;Odabrane aplikacije</string>
   <string name="peep_protection_v2_search_empty_hint">Rezultati pretraživanja prikazat će se ovdje</string>
@@ -5641,7 +5643,7 @@ Način otpornosti na hladnoću"</string>
   <string name="peep_protection_v2_search_smart_enable">Pametno aktiviranje; automatski prikaz zaštite privatnosti</string>
   <string name="peep_protection_v2_select_apps">Odabrane aplikacije</string>
   <string name="peep_protection_v2_select_apps_category_tip">Grupe aplikacija za zaštitu privatnosti možete stvarati, uređivati, uklanjati ili preimenovati u (click)Xiaomi Hyper XiaoAi(/click)</string>
-  <string name="peep_protection_v2_select_apps_category_tip_v2">"U Pro načinu rada aplikacije Xiaomi Hyper XiaoAi možete stvarati, uređivati, uklanjati ili preimenovati kategorije aplikacija za zaštitu privatnosti"</string>
+  <string name="peep_protection_v2_select_apps_category_tip_v2">"U (click)Xiaomi Hyper XiaoAi(/click) Pro načinu rada, možete stvarati, uređivati, uklanjati ili preimenovati kategorije aplikacija za zaštitu privatnosti"</string>
   <string name="peep_protection_v2_smart_enable">Pametno aktiviranje</string>
   <string name="peep_protection_v2_smart_enable_create_strategy_desc">U aplikaciji Xiaomi Hyper XiaoAi možete stvoriti pravila za zaštitu privatnosti na temelju mjesta koja često posjećujete. Kada stignete na određenu lokaciju, zaštita privatnosti automatski će se uključiti ili isključiti.</string>
   <string name="peep_protection_v2_smart_enable_create_strategy_title">Stvori pametno pravilo</string>
@@ -5649,9 +5651,11 @@ Način otpornosti na hladnoću"</string>
   <string name="peep_protection_v2_smart_enable_no_strategy_hint">Još nema pravila. Stvorite pravila za pametno aktiviranje na temelju lokacije u aplikaciji Xiaomi Hyper XiaoAi.</string>
   <string name="peep_protection_v2_smart_enable_no_strategy_hint_v2">Još nema pravila. U (click)Xiaomi Hyper XiaoAi(click) možete stvoriti pametna pravila aktivacije temeljena na lokaciji.</string>
   <string name="peep_protection_v2_smart_enable_page_desc">"U (click)Xiaomi Hyper XiaoAi(/click) možete postaviti pametna pravila temeljena na lokaciji, poput automatskog uključivanja zaštite privatnosti na cijelom zaslonu kada se nalazite u podzemnoj željeznici. Kada stignete na određenu lokaciju, zaštita privatnosti na zaslonu uključit će se prema vašem pravilu."</string>
-  <string name="peep_protection_v2_smart_enable_page_desc_v2">"U načinu rada Pro unutar Xiaomi Hyper XiaoAi možete postaviti pametna pravila aktivacije temeljena na lokaciji, kao što je: „Automatski uključi zaštitu privatnosti na cijelom zaslonu kada sam u podzemnoj željeznici”. Kada stignete na određenu lokaciju, zaštita privatnosti na zaslonu automatski će se uključiti u skladu s vašim pravilima."</string>
+  <string name="peep_protection_v2_smart_enable_page_desc_v2">"U (click)Xiaomi Hyper XiaoAi(/click) Pro načinu rada, možete postaviti pravila za pametno aktiviranje na temelju lokacije, kao što je: „Automatski uključi zaštitu privatnosti na cijelom zaslonu kada sam u podzemnoj željeznici”. Kada stignete na određenu lokaciju, zaštita privatnosti na zaslonu automatski će se uključiti u skladu s vašim pravilima."</string>
+  <string name="peep_protection_v2_smart_enable_page_desc_v4">"U (click)Xiaomi Hyper XiaoAi(/click) Pro načinu rada, možete postaviti pravila za pametno aktiviranje na temelju lokacije, kao što je: „Automatski uključi zaštitu privatnosti na cijelom zaslonu kada stignem na posao”. Kada stignete na određenu lokaciju, zaštita privatnosti na zaslonu automatski će se uključiti u skladu s vašim pravilima."</string>
   <string name="peep_protection_v2_smart_enable_prompt">Pomozi mi stvoriti pravilo za zaštitu privatnosti na zaslonu: često koristim telefon u podzemnoj željeznici i kafićima. Stvori pravila za te situacije i automatski uključi zaštitu privatnosti na zaslonu za društvene mreže i financijske aplikacije kada stignem na te lokacije.</string>
   <string name="peep_protection_v2_smart_enable_prompt_copied">Uspješno kopirano</string>
+  <string name="peep_protection_v2_smart_enable_prompt_v2">"Pomozi mi stvoriti pravilo za prikaz privatnosti: kad god se nalazim unutar %d metara od ureda, uključi prikaz privatnosti za grupu društvenih mreža, a isključi ga kada odem. Također, stvori grupu aplikacija pod nazivom „Prikaz kategorije” koja sadrži aplikacije Galerija i Poruke. Kada sam u kafiću, uključi prikaz privatnosti za tu grupu, a isključi ga kada odem."</string>
   <string name="peep_protection_v2_smart_enable_sio_unavailable">Omogućite pristup kako biste mogli koristiti ovu značajku</string>
   <string name="peep_protection_v2_smart_enable_switch_desc">Prepoznajte situacije i automatski uključite ili isključite zaštitu privatnosti na zaslonu</string>
   <string name="peep_protection_v2_smart_enable_wifi_tip">Ostavite Wi-Fi uključenim kako bi se pametna pravila preciznije aktivirala. Neke lokacije mogle bi biti prepoznate sa zakašnjenjem ili uopće ne biti prepoznate ako je Wi-Fi isključen.</string>
@@ -5865,6 +5869,7 @@ Način otpornosti na hladnoću"</string>
 "</string>
   <string name="permission_instruction_write_settings">Ovo dopuštenje aplikacijama omogućuje izmjenu postavki sustava. Zlonamjerne aplikacije mogu upotrijebiti ovo dopuštenje s postavkama vašeg sustava i utjecati na uobičajenu upotrebu vašeg uređaja.</string>
   <string name="permission_legacy_storage">Pristup fotografijama, videozapisima, zvuku, datotekama</string>
+  <string name="permission_modify_selected_media">Upravljanje dopuštenim sadržajem</string>
   <string name="permission_oaid_desc">Želite li dopustiti %1$s da prati vaše aktivnosti na drugim aplikacijama i web stranicama?</string>
   <string name="permission_only_opening_screen">Ograniči pristup tijekom pokretanja aplikacije</string>
   <string name="permission_optimization_recommendation1">Promijeni iz \"Uvijek dopusti\" u \"Odbij\"</string>
@@ -7841,10 +7846,10 @@ Povući suglasnost sada?"</string>
   <string name="st_message_phone_AntiSpam">Blokiraj pozive</string>
   <string name="st_message_phonepass">Dopusti pozive</string>
   <string name="st_msg_keyword_black">Popis blokiranih ključnih riječi</string>
-  <string name="st_msg_keyword_black_summary">Blokirati poruke od nepoznatih osoba koje sadrže određene ključne riječi</string>
+  <string name="st_msg_keyword_black_summary">Blokiraj poruke od nepoznatih osoba koje sadrže određene ključne riječi</string>
   <string name="st_msg_keyword_group">Popis blokiranih ključnih riječi</string>
   <string name="st_msg_keyword_white">Izuzeci ključnih riječi</string>
-  <string name="st_msg_keyword_white_summary">Ne blokirati poruke od nepoznatih osoba koje sadrže određene ključne riječi</string>
+  <string name="st_msg_keyword_white_summary">Ne blokiraj poruke od nepoznatih osoba koje sadrže određene ključne riječi</string>
   <string name="st_msg_other_group">Ostalo</string>
   <string name="st_msg_settings">Blokiraj poruke</string>
   <string name="st_msg_stranger_group">Poruke od stranaca</string>

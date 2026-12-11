@@ -56,6 +56,7 @@
   <string name="ai_call_cancel">Odustani</string>
   <string name="ai_call_deliver_later">Ne sada</string>
   <string name="ai_call_i_will_pick_up">"Preuzet ću osobno"</string>
+  <string name="ai_call_permission_denied_toast">"Nisu dodijeljena dopuštenja za pristup mikrofonu, kontaktima i zapisniku poziva. Nije bilo moguće koristiti AI poziv."</string>
   <string name="ai_call_put_at_door">Ostavite pred vratima</string>
   <string name="ai_call_put_at_front_desk">Ostavite na recepciji</string>
   <string name="ai_call_put_at_pickup_point">Ostavite na mjestu za preuzimanje paketa</string>

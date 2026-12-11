@@ -66,6 +66,7 @@
   <string name="ai_call_osbot_not_installed">Prvo instalirajte Xiaomi Hyper XiaoAi</string>
   <string name="ai_call_osbot_version_too_low">Prvo ažurirajte Xiaomi Hyper XiaoAi na najnoviju verziju.</string>
   <string name="ai_call_outgoing_duration">Odlazni (%1$s %2$s)</string>
+  <string name="ai_call_permission_denied_toast">"Nisu dodijeljena dopuštenja za pristup mikrofonu, kontaktima i zapisniku poziva. Nije bilo moguće otvoriti AI pomoćnika za pozive."</string>
   <string name="ai_call_play">Reproduciraj</string>
   <string name="ai_call_privacy_agree">Prihvati</string>
   <string name="ai_call_privacy_body">"Dobro došli u AI pomoćnika za pozive (AI Call Assistant). Ova usluga može odgovarati na pozive kada niste dostupni, identificirati pozivatelja i izraditi sažetke poziva.

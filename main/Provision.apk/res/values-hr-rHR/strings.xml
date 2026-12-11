@@ -567,6 +567,8 @@ Ovu značajku možete kontrolirati u Postavkama > Privatnost i sigurnost > Sigur
   <string name="permission_read_contacts_introduction">Za potvrdu vašeg identiteta</string>
   <string name="permission_read_device_store">Pristup pohrani uređaja</string>
   <string name="permission_read_device_store_summary">Za pristup preuzetim izvornim datotekama i izvornim konfiguracijskim datotekama;</string>
+  <string name="permission_read_mac_address">Pristup MAC adresi</string>
+  <string name="permission_read_mac_address_ims_summary_china">Za upućivanje poziva putem WLAN-a</string>
   <string name="permission_read_message">Čitanje SMS-a</string>
   <string name="permission_read_message_introduction">Za potvrdu vlasništva nad vašim uređajem</string>
   <string name="permission_read_note_introduction">Za pristup bilješkama i prilozima</string>
